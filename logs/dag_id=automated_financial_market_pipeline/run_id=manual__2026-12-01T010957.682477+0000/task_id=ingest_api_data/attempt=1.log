@@ -1,0 +1,27 @@
+[2026-12-01T01:10:00.240+0000] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2026-12-01T01:10:00.267+0000] {taskinstance.py:2614} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: automated_financial_market_pipeline.ingest_api_data manual__2026-12-01T01:09:57.682477+00:00 [queued]>
+[2026-12-01T01:10:00.278+0000] {taskinstance.py:2614} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: automated_financial_market_pipeline.ingest_api_data manual__2026-12-01T01:09:57.682477+00:00 [queued]>
+[2026-12-01T01:10:00.280+0000] {taskinstance.py:2867} INFO - Starting attempt 1 of 3
+[2026-12-01T01:10:00.301+0000] {taskinstance.py:2890} INFO - Executing <Task(PythonOperator): ingest_api_data> on 2026-12-01 01:09:57.682477+00:00
+[2026-12-01T01:10:00.324+0000] {standard_task_runner.py:72} INFO - Started process 1163 to run task
+[2026-12-01T01:10:00.336+0000] {standard_task_runner.py:104} INFO - Running: ['***', 'tasks', 'run', 'automated_financial_market_pipeline', 'ingest_api_data', 'manual__2026-12-01T01:09:57.682477+00:00', '--job-id', '10', '--raw', '--subdir', 'DAGS_FOLDER/market_data_dag.py', '--cfg-path', '/tmp/tmpm13c5vdm']
+[2026-12-01T01:10:00.344+0000] {standard_task_runner.py:105} INFO - Job 10: Subtask ingest_api_data
+[2026-12-01T01:10:00.431+0000] {task_command.py:467} INFO - Running <TaskInstance: automated_financial_market_pipeline.ingest_api_data manual__2026-12-01T01:09:57.682477+00:00 [running]> on host 1a9d6436b602
+[2026-12-01T01:10:00.614+0000] {taskinstance.py:3134} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='data_engineering' AIRFLOW_CTX_DAG_ID='automated_financial_market_pipeline' AIRFLOW_CTX_TASK_ID='ingest_api_data' AIRFLOW_CTX_EXECUTION_DATE='2026-12-01T01:09:57.682477+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-12-01T01:09:57.682477+00:00'
+[2026-12-01T01:10:00.621+0000] {taskinstance.py:732} INFO - ::endgroup::
+[2026-12-01T01:10:00.648+0000] {ingest.py:31} INFO - [AAPL] Calling financial REST API...
+[2026-12-01T01:10:04.151+0000] {ingest.py:31} INFO - [AAPL] Calling financial REST API...
+[2026-12-01T01:10:04.649+0000] {ingest.py:64} INFO - [AAPL] Saved original API JSON document to MongoDB.
+[2026-12-01T01:10:04.684+0000] {ingest.py:121} INFO - [AAPL] Ingestion complete. New records loaded: 0 (watermark=2026-11-30).
+[2026-12-01T01:10:17.688+0000] {ingest.py:31} INFO - [MSFT] Calling financial REST API...
+[2026-12-01T01:10:18.170+0000] {ingest.py:64} INFO - [MSFT] Saved original API JSON document to MongoDB.
+[2026-12-01T01:10:18.183+0000] {ingest.py:121} INFO - [MSFT] Ingestion complete. New records loaded: 0 (watermark=2026-11-30).
+[2026-12-01T01:10:31.189+0000] {ingest.py:31} INFO - [GOOGL] Calling financial REST API...
+[2026-12-01T01:10:31.661+0000] {ingest.py:64} INFO - [GOOGL] Saved original API JSON document to MongoDB.
+[2026-12-01T01:10:31.679+0000] {ingest.py:121} INFO - [GOOGL] Ingestion complete. New records loaded: 0 (watermark=2026-11-30).
+[2026-12-01T01:10:31.683+0000] {python.py:240} INFO - Done. Returned value was: None
+[2026-12-01T01:10:31.704+0000] {taskinstance.py:341} INFO - ::group::Post task execution logs
+[2026-12-01T01:10:31.707+0000] {taskinstance.py:353} INFO - Marking task as SUCCESS. dag_id=automated_financial_market_pipeline, task_id=ingest_api_data, run_id=manual__2026-12-01T01:09:57.682477+00:00, execution_date=20261201T010957, start_date=20261201T011000, end_date=20261201T011031
+[2026-12-01T01:10:31.800+0000] {local_task_job_runner.py:266} INFO - Task exited with return code 0
+[2026-12-01T01:10:31.853+0000] {taskinstance.py:3901} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2026-12-01T01:10:31.861+0000] {local_task_job_runner.py:245} INFO - ::endgroup::

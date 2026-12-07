@@ -1,0 +1,29 @@
+# Extra file: adds Grafana WITHOUT touching docker-compose.yml.
+# Start:  docker compose -f docker-compose.yml -f docker-compose.grafana.yml up -d grafana
+services:
+  grafana:
+    image: grafana/grafana-oss:11.3.0
+    container_name: market_grafana
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      # values come from your existing .env
+      POSTGRES_USER: ${POSTGRES_USER}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+      POSTGRES_DB: ${POSTGRES_DB}
+      GF_SECURITY_ADMIN_USER: admin
+      GF_SECURITY_ADMIN_PASSWORD: ${GRAFANA_ADMIN_PASSWORD:-admin}
+      GF_USERS_ALLOW_SIGN_UP: "false"
+      GF_ANALYTICS_REPORTING_ENABLED: "false"
+      GF_ANALYTICS_CHECK_FOR_UPDATES: "false"
+      GF_DASHBOARDS_DEFAULT_HOME_DASHBOARD_PATH: /etc/grafana/dashboards/market_overview.json
+    ports:
+      - "3000:3000"
+    volumes:
+      - grafana_data:/var/lib/grafana
+      - ./grafana/provisioning:/etc/grafana/provisioning:ro
+      - ./grafana/dashboards:/etc/grafana/dashboards:ro
+
+volumes:
+  grafana_data:

@@ -1,0 +1,24 @@
+[2026-12-04T23:55:37.890+0000] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2026-12-04T23:55:37.933+0000] {taskinstance.py:2614} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: daily_market_brief.mood_and_telegram_brief scheduled__2026-12-03T22:30:00+00:00 [queued]>
+[2026-12-04T23:55:37.955+0000] {taskinstance.py:2614} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: daily_market_brief.mood_and_telegram_brief scheduled__2026-12-03T22:30:00+00:00 [queued]>
+[2026-12-04T23:55:37.957+0000] {taskinstance.py:2867} INFO - Starting attempt 1 of 2
+[2026-12-04T23:55:37.985+0000] {taskinstance.py:2890} INFO - Executing <Task(PythonOperator): mood_and_telegram_brief> on 2026-12-03 22:30:00+00:00
+[2026-12-04T23:55:38.000+0000] {standard_task_runner.py:72} INFO - Started process 263 to run task
+[2026-12-04T23:55:38.010+0000] {standard_task_runner.py:104} INFO - Running: ['***', 'tasks', 'run', 'daily_market_brief', 'mood_and_telegram_brief', 'scheduled__2026-12-03T22:30:00+00:00', '--job-id', '45', '--raw', '--subdir', 'DAGS_FOLDER/daily_brief_dag.py', '--cfg-path', '/tmp/tmpav484dpn']
+[2026-12-04T23:55:38.021+0000] {standard_task_runner.py:105} INFO - Job 45: Subtask mood_and_telegram_brief
+[2026-12-04T23:55:38.179+0000] {task_command.py:467} INFO - Running <TaskInstance: daily_market_brief.mood_and_telegram_brief scheduled__2026-12-03T22:30:00+00:00 [running]> on host 4f12178f7a58
+[2026-12-04T23:55:38.432+0000] {taskinstance.py:3134} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='data_engineering' AIRFLOW_CTX_DAG_ID='daily_market_brief' AIRFLOW_CTX_TASK_ID='mood_and_telegram_brief' AIRFLOW_CTX_EXECUTION_DATE='2026-12-03T22:30:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-12-03T22:30:00+00:00'
+[2026-12-04T23:55:38.436+0000] {taskinstance.py:732} INFO - ::endgroup::
+[2026-12-04T23:55:38.708+0000] {mood.py:72} INFO - Saved 312 mood rows to market_mood
+[2026-12-04T23:55:39.173+0000] {daily_brief.py:134} INFO - Daily brief sent to Telegram
+[2026-12-04T23:55:39.180+0000] {python.py:240} INFO - Done. Returned value was: 📊 ملخص السوق - 2026-12-04
+🔻 AAPL: -0.3% | المزاج: محايد 😐 (63)
+🔻 GOOGL: -2.2% | المزاج: خوف 😨 (8)
+🔻 MSFT: -3.7% | المزاج: خوف 😨 (9)
+
+معلومات للاستخدام التحليلي فقط وليست نصيحة استثمارية.
+[2026-12-04T23:55:39.274+0000] {taskinstance.py:341} INFO - ::group::Post task execution logs
+[2026-12-04T23:55:39.278+0000] {taskinstance.py:353} INFO - Marking task as SUCCESS. dag_id=daily_market_brief, task_id=mood_and_telegram_brief, run_id=scheduled__2026-12-03T22:30:00+00:00, execution_date=20261203T223000, start_date=20261204T235537, end_date=20261204T235539
+[2026-12-04T23:55:39.408+0000] {local_task_job_runner.py:266} INFO - Task exited with return code 0
+[2026-12-04T23:55:39.454+0000] {taskinstance.py:3901} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2026-12-04T23:55:39.458+0000] {local_task_job_runner.py:245} INFO - ::endgroup::

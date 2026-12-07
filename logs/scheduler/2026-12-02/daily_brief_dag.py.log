@@ -1,0 +1,63 @@
+[2026-12-02T00:18:14.637+0000] {processor.py:186} INFO - Started process (PID=3775) to work on /opt/airflow/dags/daily_brief_dag.py
+[2026-12-02T00:18:14.640+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/daily_brief_dag.py for tasks to queue
+[2026-12-02T00:18:14.662+0000] {logging_mixin.py:190} INFO - [2026-12-02T00:18:14.661+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/daily_brief_dag.py
+[2026-12-02T00:18:17.798+0000] {processor.py:925} INFO - DAG(s) 'daily_market_brief' retrieved from /opt/airflow/dags/daily_brief_dag.py
+[2026-12-02T00:18:18.005+0000] {logging_mixin.py:190} INFO - [2026-12-02T00:18:17.994+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-02T00:18:18.179+0000] {logging_mixin.py:190} INFO - [2026-12-02T00:18:18.178+0000] {dag.py:4180} INFO - Setting next_dagrun for daily_market_brief to 2026-11-30 22:30:00+00:00, run_after=2026-12-01 22:30:00+00:00
+[2026-12-02T00:18:18.339+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/daily_brief_dag.py took 3.785 seconds
+[2026-12-02T00:18:48.570+0000] {processor.py:186} INFO - Started process (PID=3787) to work on /opt/airflow/dags/daily_brief_dag.py
+[2026-12-02T00:18:48.573+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/daily_brief_dag.py for tasks to queue
+[2026-12-02T00:18:48.582+0000] {logging_mixin.py:190} INFO - [2026-12-02T00:18:48.580+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/daily_brief_dag.py
+[2026-12-02T00:18:49.401+0000] {processor.py:925} INFO - DAG(s) 'daily_market_brief' retrieved from /opt/airflow/dags/daily_brief_dag.py
+[2026-12-02T00:18:49.447+0000] {logging_mixin.py:190} INFO - [2026-12-02T00:18:49.447+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-02T00:18:49.482+0000] {logging_mixin.py:190} INFO - [2026-12-02T00:18:49.481+0000] {dag.py:4180} INFO - Setting next_dagrun for daily_market_brief to 2026-11-30 22:30:00+00:00, run_after=2026-12-01 22:30:00+00:00
+[2026-12-02T00:18:49.509+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/daily_brief_dag.py took 0.952 seconds
+[2026-12-02T00:19:20.410+0000] {processor.py:186} INFO - Started process (PID=3799) to work on /opt/airflow/dags/daily_brief_dag.py
+[2026-12-02T00:19:20.414+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/daily_brief_dag.py for tasks to queue
+[2026-12-02T00:19:20.420+0000] {logging_mixin.py:190} INFO - [2026-12-02T00:19:20.419+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/daily_brief_dag.py
+[2026-12-02T00:19:20.986+0000] {processor.py:925} INFO - DAG(s) 'daily_market_brief' retrieved from /opt/airflow/dags/daily_brief_dag.py
+[2026-12-02T00:19:21.036+0000] {logging_mixin.py:190} INFO - [2026-12-02T00:19:21.036+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-02T00:19:21.064+0000] {logging_mixin.py:190} INFO - [2026-12-02T00:19:21.064+0000] {dag.py:4180} INFO - Setting next_dagrun for daily_market_brief to 2026-11-30 22:30:00+00:00, run_after=2026-12-01 22:30:00+00:00
+[2026-12-02T00:19:21.090+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/daily_brief_dag.py took 0.690 seconds
+[2026-12-02T00:19:52.076+0000] {processor.py:186} INFO - Started process (PID=3811) to work on /opt/airflow/dags/daily_brief_dag.py
+[2026-12-02T00:19:52.079+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/daily_brief_dag.py for tasks to queue
+[2026-12-02T00:19:52.086+0000] {logging_mixin.py:190} INFO - [2026-12-02T00:19:52.085+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/daily_brief_dag.py
+[2026-12-02T00:19:52.674+0000] {processor.py:925} INFO - DAG(s) 'daily_market_brief' retrieved from /opt/airflow/dags/daily_brief_dag.py
+[2026-12-02T00:19:52.738+0000] {logging_mixin.py:190} INFO - [2026-12-02T00:19:52.737+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-02T00:19:52.781+0000] {logging_mixin.py:190} INFO - [2026-12-02T00:19:52.781+0000] {dag.py:4180} INFO - Setting next_dagrun for daily_market_brief to 2026-11-30 22:30:00+00:00, run_after=2026-12-01 22:30:00+00:00
+[2026-12-02T00:19:52.827+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/daily_brief_dag.py took 0.769 seconds
+[2026-12-02T00:20:22.999+0000] {processor.py:186} INFO - Started process (PID=3823) to work on /opt/airflow/dags/daily_brief_dag.py
+[2026-12-02T00:20:23.001+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/daily_brief_dag.py for tasks to queue
+[2026-12-02T00:20:23.006+0000] {logging_mixin.py:190} INFO - [2026-12-02T00:20:23.006+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/daily_brief_dag.py
+[2026-12-02T00:20:23.565+0000] {processor.py:925} INFO - DAG(s) 'daily_market_brief' retrieved from /opt/airflow/dags/daily_brief_dag.py
+[2026-12-02T00:20:23.618+0000] {logging_mixin.py:190} INFO - [2026-12-02T00:20:23.617+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-02T00:20:23.655+0000] {logging_mixin.py:190} INFO - [2026-12-02T00:20:23.655+0000] {dag.py:4180} INFO - Setting next_dagrun for daily_market_brief to 2026-11-30 22:30:00+00:00, run_after=2026-12-01 22:30:00+00:00
+[2026-12-02T00:20:23.692+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/daily_brief_dag.py took 0.705 seconds
+[2026-12-02T00:20:53.957+0000] {processor.py:186} INFO - Started process (PID=3835) to work on /opt/airflow/dags/daily_brief_dag.py
+[2026-12-02T00:20:53.961+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/daily_brief_dag.py for tasks to queue
+[2026-12-02T00:20:53.967+0000] {logging_mixin.py:190} INFO - [2026-12-02T00:20:53.966+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/daily_brief_dag.py
+[2026-12-02T00:20:54.499+0000] {processor.py:925} INFO - DAG(s) 'daily_market_brief' retrieved from /opt/airflow/dags/daily_brief_dag.py
+[2026-12-02T00:20:54.554+0000] {logging_mixin.py:190} INFO - [2026-12-02T00:20:54.553+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-02T00:20:54.591+0000] {logging_mixin.py:190} INFO - [2026-12-02T00:20:54.591+0000] {dag.py:4180} INFO - Setting next_dagrun for daily_market_brief to 2026-11-30 22:30:00+00:00, run_after=2026-12-01 22:30:00+00:00
+[2026-12-02T00:20:54.622+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/daily_brief_dag.py took 0.683 seconds
+[2026-12-02T00:21:25.160+0000] {processor.py:186} INFO - Started process (PID=3847) to work on /opt/airflow/dags/daily_brief_dag.py
+[2026-12-02T00:21:25.164+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/daily_brief_dag.py for tasks to queue
+[2026-12-02T00:21:25.171+0000] {logging_mixin.py:190} INFO - [2026-12-02T00:21:25.171+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/daily_brief_dag.py
+[2026-12-02T00:21:25.791+0000] {processor.py:925} INFO - DAG(s) 'daily_market_brief' retrieved from /opt/airflow/dags/daily_brief_dag.py
+[2026-12-02T00:21:25.838+0000] {logging_mixin.py:190} INFO - [2026-12-02T00:21:25.837+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-02T00:21:25.889+0000] {logging_mixin.py:190} INFO - [2026-12-02T00:21:25.889+0000] {dag.py:4180} INFO - Setting next_dagrun for daily_market_brief to 2026-11-30 22:30:00+00:00, run_after=2026-12-01 22:30:00+00:00
+[2026-12-02T00:21:25.923+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/daily_brief_dag.py took 0.781 seconds
+[2026-12-02T00:21:56.343+0000] {processor.py:186} INFO - Started process (PID=3859) to work on /opt/airflow/dags/daily_brief_dag.py
+[2026-12-02T00:21:56.345+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/daily_brief_dag.py for tasks to queue
+[2026-12-02T00:21:56.350+0000] {logging_mixin.py:190} INFO - [2026-12-02T00:21:56.349+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/daily_brief_dag.py
+[2026-12-02T00:21:56.861+0000] {processor.py:925} INFO - DAG(s) 'daily_market_brief' retrieved from /opt/airflow/dags/daily_brief_dag.py
+[2026-12-02T00:21:56.917+0000] {logging_mixin.py:190} INFO - [2026-12-02T00:21:56.917+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-02T00:21:56.957+0000] {logging_mixin.py:190} INFO - [2026-12-02T00:21:56.956+0000] {dag.py:4180} INFO - Setting next_dagrun for daily_market_brief to 2026-11-30 22:30:00+00:00, run_after=2026-12-01 22:30:00+00:00
+[2026-12-02T00:21:56.992+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/daily_brief_dag.py took 0.660 seconds
+[2026-12-02T00:22:27.436+0000] {processor.py:186} INFO - Started process (PID=3871) to work on /opt/airflow/dags/daily_brief_dag.py
+[2026-12-02T00:22:27.438+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/daily_brief_dag.py for tasks to queue
+[2026-12-02T00:22:27.444+0000] {logging_mixin.py:190} INFO - [2026-12-02T00:22:27.443+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/daily_brief_dag.py
+[2026-12-02T00:22:28.003+0000] {processor.py:925} INFO - DAG(s) 'daily_market_brief' retrieved from /opt/airflow/dags/daily_brief_dag.py
+[2026-12-02T00:22:28.050+0000] {logging_mixin.py:190} INFO - [2026-12-02T00:22:28.049+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-02T00:22:28.083+0000] {logging_mixin.py:190} INFO - [2026-12-02T00:22:28.082+0000] {dag.py:4180} INFO - Setting next_dagrun for daily_market_brief to 2026-11-30 22:30:00+00:00, run_after=2026-12-01 22:30:00+00:00
+[2026-12-02T00:22:28.123+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/daily_brief_dag.py took 0.698 seconds

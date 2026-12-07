@@ -1,0 +1,26 @@
+[2026-12-01T01:10:33.980+0000] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2026-12-01T01:10:34.037+0000] {taskinstance.py:2614} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: automated_financial_market_pipeline.transform_and_load_metrics manual__2026-12-01T01:09:57.682477+00:00 [queued]>
+[2026-12-01T01:10:34.064+0000] {taskinstance.py:2614} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: automated_financial_market_pipeline.transform_and_load_metrics manual__2026-12-01T01:09:57.682477+00:00 [queued]>
+[2026-12-01T01:10:34.075+0000] {taskinstance.py:2867} INFO - Starting attempt 1 of 3
+[2026-12-01T01:10:34.103+0000] {taskinstance.py:2890} INFO - Executing <Task(PythonOperator): transform_and_load_metrics> on 2026-12-01 01:09:57.682477+00:00
+[2026-12-01T01:10:34.121+0000] {standard_task_runner.py:72} INFO - Started process 1188 to run task
+[2026-12-01T01:10:34.132+0000] {standard_task_runner.py:104} INFO - Running: ['***', 'tasks', 'run', 'automated_financial_market_pipeline', 'transform_and_load_metrics', 'manual__2026-12-01T01:09:57.682477+00:00', '--job-id', '11', '--raw', '--subdir', 'DAGS_FOLDER/market_data_dag.py', '--cfg-path', '/tmp/tmplb8clr_h']
+[2026-12-01T01:10:34.143+0000] {standard_task_runner.py:105} INFO - Job 11: Subtask transform_and_load_metrics
+[2026-12-01T01:10:34.296+0000] {task_command.py:467} INFO - Running <TaskInstance: automated_financial_market_pipeline.transform_and_load_metrics manual__2026-12-01T01:09:57.682477+00:00 [running]> on host 1a9d6436b602
+[2026-12-01T01:10:34.528+0000] {taskinstance.py:3134} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='data_engineering' AIRFLOW_CTX_DAG_ID='automated_financial_market_pipeline' AIRFLOW_CTX_TASK_ID='transform_and_load_metrics' AIRFLOW_CTX_EXECUTION_DATE='2026-12-01T01:09:57.682477+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-12-01T01:09:57.682477+00:00'
+[2026-12-01T01:10:34.531+0000] {taskinstance.py:732} INFO - ::endgroup::
+[2026-12-01T01:10:34.561+0000] {transform.py:13} INFO - [AAPL] Starting Pandas transformation...
+[2026-12-01T01:10:34.624+0000] {transform.py:51} INFO - [AAPL] Cleaned rows: 100 -> 100
+[2026-12-01T01:10:34.705+0000] {transform.py:97} INFO - [AAPL] Successfully loaded 100 analytical records.
+[2026-12-01T01:10:34.709+0000] {transform.py:13} INFO - [MSFT] Starting Pandas transformation...
+[2026-12-01T01:10:34.725+0000] {transform.py:51} INFO - [MSFT] Cleaned rows: 100 -> 100
+[2026-12-01T01:10:34.794+0000] {transform.py:97} INFO - [MSFT] Successfully loaded 100 analytical records.
+[2026-12-01T01:10:34.798+0000] {transform.py:13} INFO - [GOOGL] Starting Pandas transformation...
+[2026-12-01T01:10:34.814+0000] {transform.py:51} INFO - [GOOGL] Cleaned rows: 100 -> 100
+[2026-12-01T01:10:34.880+0000] {transform.py:97} INFO - [GOOGL] Successfully loaded 100 analytical records.
+[2026-12-01T01:10:34.883+0000] {python.py:240} INFO - Done. Returned value was: None
+[2026-12-01T01:10:34.903+0000] {taskinstance.py:341} INFO - ::group::Post task execution logs
+[2026-12-01T01:10:34.906+0000] {taskinstance.py:353} INFO - Marking task as SUCCESS. dag_id=automated_financial_market_pipeline, task_id=transform_and_load_metrics, run_id=manual__2026-12-01T01:09:57.682477+00:00, execution_date=20261201T010957, start_date=20261201T011034, end_date=20261201T011034
+[2026-12-01T01:10:34.996+0000] {local_task_job_runner.py:266} INFO - Task exited with return code 0
+[2026-12-01T01:10:35.050+0000] {taskinstance.py:3901} INFO - 2 downstream tasks scheduled from follow-on schedule check
+[2026-12-01T01:10:35.056+0000] {local_task_job_runner.py:245} INFO - ::endgroup::

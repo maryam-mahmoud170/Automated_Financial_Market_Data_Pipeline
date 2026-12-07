@@ -1,0 +1,483 @@
+[2026-12-07T12:25:21.164+0000] {processor.py:186} INFO - Started process (PID=4578) to work on /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:25:21.187+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/spike_news_dag.py for tasks to queue
+[2026-12-07T12:25:21.217+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:25:21.216+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:25:27.269+0000] {processor.py:925} INFO - DAG(s) 'spike_news_pipeline' retrieved from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:25:27.982+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:25:27.981+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:25:28.303+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:25:28.302+0000] {dag.py:4180} INFO - Setting next_dagrun for spike_news_pipeline to 2026-12-04 22:20:00+00:00, run_after=2026-12-07 22:20:00+00:00
+[2026-12-07T12:25:28.451+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/spike_news_dag.py took 7.446 seconds
+[2026-12-07T12:25:59.345+0000] {processor.py:186} INFO - Started process (PID=4610) to work on /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:25:59.348+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/spike_news_dag.py for tasks to queue
+[2026-12-07T12:25:59.367+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:25:59.366+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:26:02.413+0000] {processor.py:925} INFO - DAG(s) 'spike_news_pipeline' retrieved from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:26:02.664+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:26:02.663+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:26:02.841+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:26:02.830+0000] {dag.py:4180} INFO - Setting next_dagrun for spike_news_pipeline to 2026-12-04 22:20:00+00:00, run_after=2026-12-07 22:20:00+00:00
+[2026-12-07T12:26:02.949+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/spike_news_dag.py took 3.637 seconds
+[2026-12-07T12:26:33.878+0000] {processor.py:186} INFO - Started process (PID=4635) to work on /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:26:33.881+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/spike_news_dag.py for tasks to queue
+[2026-12-07T12:26:33.891+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:26:33.889+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:26:34.844+0000] {processor.py:925} INFO - DAG(s) 'spike_news_pipeline' retrieved from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:26:34.891+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:26:34.890+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:26:34.929+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:26:34.929+0000] {dag.py:4180} INFO - Setting next_dagrun for spike_news_pipeline to 2026-12-04 22:20:00+00:00, run_after=2026-12-07 22:20:00+00:00
+[2026-12-07T12:26:34.961+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/spike_news_dag.py took 1.107 seconds
+[2026-12-07T12:27:05.253+0000] {processor.py:186} INFO - Started process (PID=4659) to work on /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:27:05.256+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/spike_news_dag.py for tasks to queue
+[2026-12-07T12:27:05.266+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:27:05.265+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:27:06.107+0000] {processor.py:925} INFO - DAG(s) 'spike_news_pipeline' retrieved from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:27:06.163+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:27:06.163+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:27:06.207+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:27:06.207+0000] {dag.py:4180} INFO - Setting next_dagrun for spike_news_pipeline to 2026-12-04 22:20:00+00:00, run_after=2026-12-07 22:20:00+00:00
+[2026-12-07T12:27:06.246+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/spike_news_dag.py took 1.013 seconds
+[2026-12-07T12:27:36.443+0000] {processor.py:186} INFO - Started process (PID=4683) to work on /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:27:36.446+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/spike_news_dag.py for tasks to queue
+[2026-12-07T12:27:36.452+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:27:36.452+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:27:37.089+0000] {processor.py:925} INFO - DAG(s) 'spike_news_pipeline' retrieved from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:27:37.131+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:27:37.130+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:27:37.192+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:27:37.192+0000] {dag.py:4180} INFO - Setting next_dagrun for spike_news_pipeline to 2026-12-04 22:20:00+00:00, run_after=2026-12-07 22:20:00+00:00
+[2026-12-07T12:27:37.239+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/spike_news_dag.py took 0.807 seconds
+[2026-12-07T12:28:07.651+0000] {processor.py:186} INFO - Started process (PID=4707) to work on /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:28:07.653+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/spike_news_dag.py for tasks to queue
+[2026-12-07T12:28:07.660+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:28:07.659+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:28:08.230+0000] {processor.py:925} INFO - DAG(s) 'spike_news_pipeline' retrieved from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:28:08.297+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:28:08.296+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:28:08.351+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:28:08.351+0000] {dag.py:4180} INFO - Setting next_dagrun for spike_news_pipeline to 2026-12-04 22:20:00+00:00, run_after=2026-12-07 22:20:00+00:00
+[2026-12-07T12:28:08.379+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/spike_news_dag.py took 0.744 seconds
+[2026-12-07T12:28:39.025+0000] {processor.py:186} INFO - Started process (PID=4731) to work on /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:28:39.028+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/spike_news_dag.py for tasks to queue
+[2026-12-07T12:28:39.034+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:28:39.033+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:28:39.628+0000] {processor.py:925} INFO - DAG(s) 'spike_news_pipeline' retrieved from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:28:39.679+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:28:39.679+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:28:39.719+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:28:39.718+0000] {dag.py:4180} INFO - Setting next_dagrun for spike_news_pipeline to 2026-12-04 22:20:00+00:00, run_after=2026-12-07 22:20:00+00:00
+[2026-12-07T12:28:39.751+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/spike_news_dag.py took 0.747 seconds
+[2026-12-07T12:29:10.068+0000] {processor.py:186} INFO - Started process (PID=4755) to work on /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:29:10.071+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/spike_news_dag.py for tasks to queue
+[2026-12-07T12:29:10.076+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:29:10.076+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:29:10.598+0000] {processor.py:925} INFO - DAG(s) 'spike_news_pipeline' retrieved from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:29:10.652+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:29:10.651+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:29:10.687+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:29:10.686+0000] {dag.py:4180} INFO - Setting next_dagrun for spike_news_pipeline to 2026-12-04 22:20:00+00:00, run_after=2026-12-07 22:20:00+00:00
+[2026-12-07T12:29:10.724+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/spike_news_dag.py took 0.666 seconds
+[2026-12-07T12:29:40.890+0000] {processor.py:186} INFO - Started process (PID=4778) to work on /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:29:40.894+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/spike_news_dag.py for tasks to queue
+[2026-12-07T12:29:40.903+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:29:40.902+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:29:41.513+0000] {processor.py:925} INFO - DAG(s) 'spike_news_pipeline' retrieved from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:29:41.569+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:29:41.568+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:29:41.609+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:29:41.608+0000] {dag.py:4180} INFO - Setting next_dagrun for spike_news_pipeline to 2026-12-04 22:20:00+00:00, run_after=2026-12-07 22:20:00+00:00
+[2026-12-07T12:29:41.652+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/spike_news_dag.py took 0.787 seconds
+[2026-12-07T12:30:12.427+0000] {processor.py:186} INFO - Started process (PID=4802) to work on /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:30:12.431+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/spike_news_dag.py for tasks to queue
+[2026-12-07T12:30:12.439+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:30:12.439+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:30:12.959+0000] {processor.py:925} INFO - DAG(s) 'spike_news_pipeline' retrieved from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:30:13.005+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:30:13.005+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:30:13.041+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:30:13.041+0000] {dag.py:4180} INFO - Setting next_dagrun for spike_news_pipeline to 2026-12-04 22:20:00+00:00, run_after=2026-12-07 22:20:00+00:00
+[2026-12-07T12:30:13.076+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/spike_news_dag.py took 0.675 seconds
+[2026-12-07T12:30:43.521+0000] {processor.py:186} INFO - Started process (PID=4826) to work on /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:30:43.524+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/spike_news_dag.py for tasks to queue
+[2026-12-07T12:30:43.529+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:30:43.529+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:30:44.031+0000] {processor.py:925} INFO - DAG(s) 'spike_news_pipeline' retrieved from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:30:44.076+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:30:44.076+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:30:44.113+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:30:44.112+0000] {dag.py:4180} INFO - Setting next_dagrun for spike_news_pipeline to 2026-12-04 22:20:00+00:00, run_after=2026-12-07 22:20:00+00:00
+[2026-12-07T12:30:44.141+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/spike_news_dag.py took 0.654 seconds
+[2026-12-07T12:31:14.355+0000] {processor.py:186} INFO - Started process (PID=4850) to work on /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:31:14.358+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/spike_news_dag.py for tasks to queue
+[2026-12-07T12:31:14.365+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:31:14.364+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:31:14.961+0000] {processor.py:925} INFO - DAG(s) 'spike_news_pipeline' retrieved from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:31:15.088+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:31:15.088+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:31:15.196+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:31:15.196+0000] {dag.py:4180} INFO - Setting next_dagrun for spike_news_pipeline to 2026-12-04 22:20:00+00:00, run_after=2026-12-07 22:20:00+00:00
+[2026-12-07T12:31:15.232+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/spike_news_dag.py took 0.891 seconds
+[2026-12-07T12:31:45.347+0000] {processor.py:186} INFO - Started process (PID=4871) to work on /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:31:45.350+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/spike_news_dag.py for tasks to queue
+[2026-12-07T12:31:45.356+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:31:45.355+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:31:45.958+0000] {processor.py:925} INFO - DAG(s) 'spike_news_pipeline' retrieved from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:31:46.005+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:31:46.004+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:31:46.041+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:31:46.040+0000] {dag.py:4180} INFO - Setting next_dagrun for spike_news_pipeline to 2026-12-04 22:20:00+00:00, run_after=2026-12-07 22:20:00+00:00
+[2026-12-07T12:31:46.068+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/spike_news_dag.py took 0.738 seconds
+[2026-12-07T12:32:16.525+0000] {processor.py:186} INFO - Started process (PID=4895) to work on /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:32:16.528+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/spike_news_dag.py for tasks to queue
+[2026-12-07T12:32:16.535+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:32:16.534+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:32:17.186+0000] {processor.py:925} INFO - DAG(s) 'spike_news_pipeline' retrieved from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:32:17.229+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:32:17.229+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:32:17.274+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:32:17.274+0000] {dag.py:4180} INFO - Setting next_dagrun for spike_news_pipeline to 2026-12-04 22:20:00+00:00, run_after=2026-12-07 22:20:00+00:00
+[2026-12-07T12:32:17.308+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/spike_news_dag.py took 0.802 seconds
+[2026-12-07T12:32:47.848+0000] {processor.py:186} INFO - Started process (PID=4919) to work on /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:32:47.851+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/spike_news_dag.py for tasks to queue
+[2026-12-07T12:32:47.859+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:32:47.858+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:32:48.468+0000] {processor.py:925} INFO - DAG(s) 'spike_news_pipeline' retrieved from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:32:48.519+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:32:48.519+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:32:48.567+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:32:48.567+0000] {dag.py:4180} INFO - Setting next_dagrun for spike_news_pipeline to 2026-12-04 22:20:00+00:00, run_after=2026-12-07 22:20:00+00:00
+[2026-12-07T12:32:48.604+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/spike_news_dag.py took 0.774 seconds
+[2026-12-07T12:33:18.779+0000] {processor.py:186} INFO - Started process (PID=4943) to work on /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:33:18.781+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/spike_news_dag.py for tasks to queue
+[2026-12-07T12:33:18.785+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:33:18.785+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:33:19.385+0000] {processor.py:925} INFO - DAG(s) 'spike_news_pipeline' retrieved from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:33:19.434+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:33:19.434+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:33:19.471+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:33:19.471+0000] {dag.py:4180} INFO - Setting next_dagrun for spike_news_pipeline to 2026-12-04 22:20:00+00:00, run_after=2026-12-07 22:20:00+00:00
+[2026-12-07T12:33:19.507+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/spike_news_dag.py took 0.737 seconds
+[2026-12-07T12:33:50.272+0000] {processor.py:186} INFO - Started process (PID=4967) to work on /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:33:50.275+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/spike_news_dag.py for tasks to queue
+[2026-12-07T12:33:50.284+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:33:50.282+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:33:50.910+0000] {processor.py:925} INFO - DAG(s) 'spike_news_pipeline' retrieved from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:33:50.955+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:33:50.955+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:33:50.991+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:33:50.990+0000] {dag.py:4180} INFO - Setting next_dagrun for spike_news_pipeline to 2026-12-04 22:20:00+00:00, run_after=2026-12-07 22:20:00+00:00
+[2026-12-07T12:33:51.030+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/spike_news_dag.py took 0.770 seconds
+[2026-12-07T12:34:21.210+0000] {processor.py:186} INFO - Started process (PID=4991) to work on /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:34:21.213+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/spike_news_dag.py for tasks to queue
+[2026-12-07T12:34:21.218+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:34:21.218+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:34:21.780+0000] {processor.py:925} INFO - DAG(s) 'spike_news_pipeline' retrieved from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:34:21.841+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:34:21.840+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:34:21.922+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:34:21.921+0000] {dag.py:4180} INFO - Setting next_dagrun for spike_news_pipeline to 2026-12-04 22:20:00+00:00, run_after=2026-12-07 22:20:00+00:00
+[2026-12-07T12:34:21.964+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/spike_news_dag.py took 0.797 seconds
+[2026-12-07T12:34:52.180+0000] {processor.py:186} INFO - Started process (PID=5015) to work on /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:34:52.184+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/spike_news_dag.py for tasks to queue
+[2026-12-07T12:34:52.192+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:34:52.191+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:34:52.755+0000] {processor.py:925} INFO - DAG(s) 'spike_news_pipeline' retrieved from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:34:52.799+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:34:52.798+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:34:52.834+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:34:52.833+0000] {dag.py:4180} INFO - Setting next_dagrun for spike_news_pipeline to 2026-12-04 22:20:00+00:00, run_after=2026-12-07 22:20:00+00:00
+[2026-12-07T12:34:52.875+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/spike_news_dag.py took 0.711 seconds
+[2026-12-07T12:35:23.149+0000] {processor.py:186} INFO - Started process (PID=5037) to work on /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:35:23.151+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/spike_news_dag.py for tasks to queue
+[2026-12-07T12:35:23.157+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:35:23.156+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:35:23.718+0000] {processor.py:925} INFO - DAG(s) 'spike_news_pipeline' retrieved from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:35:23.766+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:35:23.766+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:35:23.811+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:35:23.811+0000] {dag.py:4180} INFO - Setting next_dagrun for spike_news_pipeline to 2026-12-04 22:20:00+00:00, run_after=2026-12-07 22:20:00+00:00
+[2026-12-07T12:35:23.843+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/spike_news_dag.py took 0.706 seconds
+[2026-12-07T12:35:54.488+0000] {processor.py:186} INFO - Started process (PID=5061) to work on /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:35:54.491+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/spike_news_dag.py for tasks to queue
+[2026-12-07T12:35:54.495+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:35:54.494+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:35:55.080+0000] {processor.py:925} INFO - DAG(s) 'spike_news_pipeline' retrieved from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:35:55.123+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:35:55.122+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:35:55.156+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:35:55.156+0000] {dag.py:4180} INFO - Setting next_dagrun for spike_news_pipeline to 2026-12-04 22:20:00+00:00, run_after=2026-12-07 22:20:00+00:00
+[2026-12-07T12:35:55.186+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/spike_news_dag.py took 0.709 seconds
+[2026-12-07T12:36:25.526+0000] {processor.py:186} INFO - Started process (PID=5081) to work on /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:36:25.529+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/spike_news_dag.py for tasks to queue
+[2026-12-07T12:36:25.536+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:36:25.535+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:36:26.432+0000] {processor.py:925} INFO - DAG(s) 'spike_news_pipeline' retrieved from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:36:26.504+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:36:26.503+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:36:26.579+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:36:26.578+0000] {dag.py:4180} INFO - Setting next_dagrun for spike_news_pipeline to 2026-12-04 22:20:00+00:00, run_after=2026-12-07 22:20:00+00:00
+[2026-12-07T12:36:26.619+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/spike_news_dag.py took 1.110 seconds
+[2026-12-07T12:36:56.852+0000] {processor.py:186} INFO - Started process (PID=5105) to work on /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:36:56.855+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/spike_news_dag.py for tasks to queue
+[2026-12-07T12:36:56.862+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:36:56.861+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:36:57.559+0000] {processor.py:925} INFO - DAG(s) 'spike_news_pipeline' retrieved from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:36:57.616+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:36:57.615+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:36:57.671+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:36:57.671+0000] {dag.py:4180} INFO - Setting next_dagrun for spike_news_pipeline to 2026-12-04 22:20:00+00:00, run_after=2026-12-07 22:20:00+00:00
+[2026-12-07T12:36:57.707+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/spike_news_dag.py took 0.872 seconds
+[2026-12-07T12:37:28.076+0000] {processor.py:186} INFO - Started process (PID=5129) to work on /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:37:28.086+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/spike_news_dag.py for tasks to queue
+[2026-12-07T12:37:28.099+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:37:28.098+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:37:28.879+0000] {processor.py:925} INFO - DAG(s) 'spike_news_pipeline' retrieved from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:37:28.931+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:37:28.930+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:37:28.974+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:37:28.973+0000] {dag.py:4180} INFO - Setting next_dagrun for spike_news_pipeline to 2026-12-04 22:20:00+00:00, run_after=2026-12-07 22:20:00+00:00
+[2026-12-07T12:37:29.008+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/spike_news_dag.py took 0.957 seconds
+[2026-12-07T12:37:59.342+0000] {processor.py:186} INFO - Started process (PID=5153) to work on /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:37:59.344+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/spike_news_dag.py for tasks to queue
+[2026-12-07T12:37:59.350+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:37:59.349+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:37:59.876+0000] {processor.py:925} INFO - DAG(s) 'spike_news_pipeline' retrieved from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:37:59.923+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:37:59.923+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:37:59.957+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:37:59.957+0000] {dag.py:4180} INFO - Setting next_dagrun for spike_news_pipeline to 2026-12-04 22:20:00+00:00, run_after=2026-12-07 22:20:00+00:00
+[2026-12-07T12:37:59.993+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/spike_news_dag.py took 0.665 seconds
+[2026-12-07T12:38:30.572+0000] {processor.py:186} INFO - Started process (PID=5177) to work on /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:38:30.577+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/spike_news_dag.py for tasks to queue
+[2026-12-07T12:38:30.588+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:38:30.587+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:38:31.255+0000] {processor.py:925} INFO - DAG(s) 'spike_news_pipeline' retrieved from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:38:31.306+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:38:31.305+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:38:31.349+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:38:31.349+0000] {dag.py:4180} INFO - Setting next_dagrun for spike_news_pipeline to 2026-12-04 22:20:00+00:00, run_after=2026-12-07 22:20:00+00:00
+[2026-12-07T12:38:31.381+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/spike_news_dag.py took 0.833 seconds
+[2026-12-07T12:39:01.593+0000] {processor.py:186} INFO - Started process (PID=5201) to work on /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:39:01.595+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/spike_news_dag.py for tasks to queue
+[2026-12-07T12:39:01.601+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:39:01.600+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:39:02.284+0000] {processor.py:925} INFO - DAG(s) 'spike_news_pipeline' retrieved from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:39:02.340+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:39:02.340+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:39:02.380+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:39:02.380+0000] {dag.py:4180} INFO - Setting next_dagrun for spike_news_pipeline to 2026-12-04 22:20:00+00:00, run_after=2026-12-07 22:20:00+00:00
+[2026-12-07T12:39:02.421+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/spike_news_dag.py took 0.841 seconds
+[2026-12-07T12:39:32.619+0000] {processor.py:186} INFO - Started process (PID=5225) to work on /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:39:32.622+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/spike_news_dag.py for tasks to queue
+[2026-12-07T12:39:32.630+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:39:32.629+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:39:33.331+0000] {processor.py:925} INFO - DAG(s) 'spike_news_pipeline' retrieved from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:39:33.386+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:39:33.385+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:39:33.431+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:39:33.430+0000] {dag.py:4180} INFO - Setting next_dagrun for spike_news_pipeline to 2026-12-04 22:20:00+00:00, run_after=2026-12-07 22:20:00+00:00
+[2026-12-07T12:39:33.465+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/spike_news_dag.py took 0.871 seconds
+[2026-12-07T12:40:03.962+0000] {processor.py:186} INFO - Started process (PID=5249) to work on /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:40:03.965+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/spike_news_dag.py for tasks to queue
+[2026-12-07T12:40:03.970+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:40:03.970+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:40:04.525+0000] {processor.py:925} INFO - DAG(s) 'spike_news_pipeline' retrieved from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:40:04.594+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:40:04.593+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:40:04.663+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:40:04.663+0000] {dag.py:4180} INFO - Setting next_dagrun for spike_news_pipeline to 2026-12-04 22:20:00+00:00, run_after=2026-12-07 22:20:00+00:00
+[2026-12-07T12:40:04.709+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/spike_news_dag.py took 0.758 seconds
+[2026-12-07T12:40:35.404+0000] {processor.py:186} INFO - Started process (PID=5273) to work on /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:40:35.407+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/spike_news_dag.py for tasks to queue
+[2026-12-07T12:40:35.412+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:40:35.411+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:40:35.956+0000] {processor.py:925} INFO - DAG(s) 'spike_news_pipeline' retrieved from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:40:36.016+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:40:36.015+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:40:36.059+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:40:36.058+0000] {dag.py:4180} INFO - Setting next_dagrun for spike_news_pipeline to 2026-12-04 22:20:00+00:00, run_after=2026-12-07 22:20:00+00:00
+[2026-12-07T12:40:36.095+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/spike_news_dag.py took 0.700 seconds
+[2026-12-07T12:41:06.413+0000] {processor.py:186} INFO - Started process (PID=5297) to work on /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:41:06.416+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/spike_news_dag.py for tasks to queue
+[2026-12-07T12:41:06.421+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:41:06.421+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:41:06.898+0000] {processor.py:925} INFO - DAG(s) 'spike_news_pipeline' retrieved from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:41:06.944+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:41:06.943+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:41:06.979+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:41:06.979+0000] {dag.py:4180} INFO - Setting next_dagrun for spike_news_pipeline to 2026-12-04 22:20:00+00:00, run_after=2026-12-07 22:20:00+00:00
+[2026-12-07T12:41:07.009+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/spike_news_dag.py took 0.611 seconds
+[2026-12-07T12:41:37.761+0000] {processor.py:186} INFO - Started process (PID=5321) to work on /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:41:37.764+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/spike_news_dag.py for tasks to queue
+[2026-12-07T12:41:37.771+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:41:37.770+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:41:38.385+0000] {processor.py:925} INFO - DAG(s) 'spike_news_pipeline' retrieved from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:41:38.426+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:41:38.426+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:41:38.469+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:41:38.469+0000] {dag.py:4180} INFO - Setting next_dagrun for spike_news_pipeline to 2026-12-04 22:20:00+00:00, run_after=2026-12-07 22:20:00+00:00
+[2026-12-07T12:41:38.508+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/spike_news_dag.py took 0.764 seconds
+[2026-12-07T12:42:09.436+0000] {processor.py:186} INFO - Started process (PID=5345) to work on /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:42:09.440+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/spike_news_dag.py for tasks to queue
+[2026-12-07T12:42:09.445+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:42:09.444+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:42:10.042+0000] {processor.py:925} INFO - DAG(s) 'spike_news_pipeline' retrieved from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:42:10.087+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:42:10.087+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:42:10.125+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:42:10.125+0000] {dag.py:4180} INFO - Setting next_dagrun for spike_news_pipeline to 2026-12-04 22:20:00+00:00, run_after=2026-12-07 22:20:00+00:00
+[2026-12-07T12:42:10.155+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/spike_news_dag.py took 0.737 seconds
+[2026-12-07T12:42:40.850+0000] {processor.py:186} INFO - Started process (PID=5369) to work on /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:42:40.853+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/spike_news_dag.py for tasks to queue
+[2026-12-07T12:42:40.860+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:42:40.859+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:42:41.386+0000] {processor.py:925} INFO - DAG(s) 'spike_news_pipeline' retrieved from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:42:41.443+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:42:41.442+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:42:41.498+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:42:41.498+0000] {dag.py:4180} INFO - Setting next_dagrun for spike_news_pipeline to 2026-12-04 22:20:00+00:00, run_after=2026-12-07 22:20:00+00:00
+[2026-12-07T12:42:41.542+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/spike_news_dag.py took 0.708 seconds
+[2026-12-07T12:43:11.980+0000] {processor.py:186} INFO - Started process (PID=5393) to work on /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:43:11.982+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/spike_news_dag.py for tasks to queue
+[2026-12-07T12:43:11.988+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:43:11.988+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:43:12.619+0000] {processor.py:925} INFO - DAG(s) 'spike_news_pipeline' retrieved from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:43:12.708+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:43:12.707+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:43:12.762+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:43:12.761+0000] {dag.py:4180} INFO - Setting next_dagrun for spike_news_pipeline to 2026-12-04 22:20:00+00:00, run_after=2026-12-07 22:20:00+00:00
+[2026-12-07T12:43:12.805+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/spike_news_dag.py took 0.837 seconds
+[2026-12-07T12:43:43.679+0000] {processor.py:186} INFO - Started process (PID=5417) to work on /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:43:43.681+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/spike_news_dag.py for tasks to queue
+[2026-12-07T12:43:43.686+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:43:43.685+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:43:44.257+0000] {processor.py:925} INFO - DAG(s) 'spike_news_pipeline' retrieved from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:43:44.307+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:43:44.306+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:43:44.350+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:43:44.349+0000] {dag.py:4180} INFO - Setting next_dagrun for spike_news_pipeline to 2026-12-04 22:20:00+00:00, run_after=2026-12-07 22:20:00+00:00
+[2026-12-07T12:43:44.386+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/spike_news_dag.py took 0.717 seconds
+[2026-12-07T12:44:14.899+0000] {processor.py:186} INFO - Started process (PID=5441) to work on /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:44:14.901+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/spike_news_dag.py for tasks to queue
+[2026-12-07T12:44:14.906+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:44:14.906+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:44:15.551+0000] {processor.py:925} INFO - DAG(s) 'spike_news_pipeline' retrieved from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:44:15.630+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:44:15.630+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:44:15.695+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:44:15.694+0000] {dag.py:4180} INFO - Setting next_dagrun for spike_news_pipeline to 2026-12-04 22:20:00+00:00, run_after=2026-12-07 22:20:00+00:00
+[2026-12-07T12:44:15.745+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/spike_news_dag.py took 0.855 seconds
+[2026-12-07T12:44:46.586+0000] {processor.py:186} INFO - Started process (PID=5465) to work on /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:44:46.589+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/spike_news_dag.py for tasks to queue
+[2026-12-07T12:44:46.594+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:44:46.594+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:44:47.197+0000] {processor.py:925} INFO - DAG(s) 'spike_news_pipeline' retrieved from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:44:47.239+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:44:47.239+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:44:47.275+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:44:47.274+0000] {dag.py:4180} INFO - Setting next_dagrun for spike_news_pipeline to 2026-12-04 22:20:00+00:00, run_after=2026-12-07 22:20:00+00:00
+[2026-12-07T12:44:47.301+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/spike_news_dag.py took 0.733 seconds
+[2026-12-07T12:45:18.061+0000] {processor.py:186} INFO - Started process (PID=5489) to work on /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:45:18.065+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/spike_news_dag.py for tasks to queue
+[2026-12-07T12:45:18.070+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:45:18.069+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:45:18.593+0000] {processor.py:925} INFO - DAG(s) 'spike_news_pipeline' retrieved from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:45:18.647+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:45:18.646+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:45:18.680+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:45:18.680+0000] {dag.py:4180} INFO - Setting next_dagrun for spike_news_pipeline to 2026-12-04 22:20:00+00:00, run_after=2026-12-07 22:20:00+00:00
+[2026-12-07T12:45:18.709+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/spike_news_dag.py took 0.664 seconds
+[2026-12-07T12:45:49.385+0000] {processor.py:186} INFO - Started process (PID=5513) to work on /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:45:49.387+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/spike_news_dag.py for tasks to queue
+[2026-12-07T12:45:49.393+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:45:49.392+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:45:49.953+0000] {processor.py:925} INFO - DAG(s) 'spike_news_pipeline' retrieved from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:45:49.998+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:45:49.998+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:45:50.034+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:45:50.034+0000] {dag.py:4180} INFO - Setting next_dagrun for spike_news_pipeline to 2026-12-04 22:20:00+00:00, run_after=2026-12-07 22:20:00+00:00
+[2026-12-07T12:45:50.067+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/spike_news_dag.py took 0.692 seconds
+[2026-12-07T12:46:20.762+0000] {processor.py:186} INFO - Started process (PID=5537) to work on /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:46:20.765+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/spike_news_dag.py for tasks to queue
+[2026-12-07T12:46:20.772+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:46:20.771+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:46:21.361+0000] {processor.py:925} INFO - DAG(s) 'spike_news_pipeline' retrieved from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:46:21.411+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:46:21.411+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:46:21.451+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:46:21.450+0000] {dag.py:4180} INFO - Setting next_dagrun for spike_news_pipeline to 2026-12-04 22:20:00+00:00, run_after=2026-12-07 22:20:00+00:00
+[2026-12-07T12:46:21.482+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/spike_news_dag.py took 0.735 seconds
+[2026-12-07T12:46:52.031+0000] {processor.py:186} INFO - Started process (PID=5561) to work on /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:46:52.035+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/spike_news_dag.py for tasks to queue
+[2026-12-07T12:46:52.044+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:46:52.043+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:46:52.680+0000] {processor.py:925} INFO - DAG(s) 'spike_news_pipeline' retrieved from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:46:52.750+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:46:52.749+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:46:52.807+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:46:52.807+0000] {dag.py:4180} INFO - Setting next_dagrun for spike_news_pipeline to 2026-12-04 22:20:00+00:00, run_after=2026-12-07 22:20:00+00:00
+[2026-12-07T12:46:52.854+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/spike_news_dag.py took 0.846 seconds
+[2026-12-07T12:47:23.251+0000] {processor.py:186} INFO - Started process (PID=5585) to work on /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:47:23.254+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/spike_news_dag.py for tasks to queue
+[2026-12-07T12:47:23.258+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:47:23.258+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:47:23.811+0000] {processor.py:925} INFO - DAG(s) 'spike_news_pipeline' retrieved from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:47:23.851+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:47:23.851+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:47:23.885+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:47:23.885+0000] {dag.py:4180} INFO - Setting next_dagrun for spike_news_pipeline to 2026-12-04 22:20:00+00:00, run_after=2026-12-07 22:20:00+00:00
+[2026-12-07T12:47:23.929+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/spike_news_dag.py took 0.686 seconds
+[2026-12-07T12:47:54.374+0000] {processor.py:186} INFO - Started process (PID=5609) to work on /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:47:54.377+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/spike_news_dag.py for tasks to queue
+[2026-12-07T12:47:54.383+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:47:54.382+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:47:54.919+0000] {processor.py:925} INFO - DAG(s) 'spike_news_pipeline' retrieved from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:47:54.968+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:47:54.967+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:47:55.036+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:47:55.036+0000] {dag.py:4180} INFO - Setting next_dagrun for spike_news_pipeline to 2026-12-04 22:20:00+00:00, run_after=2026-12-07 22:20:00+00:00
+[2026-12-07T12:47:55.071+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/spike_news_dag.py took 0.715 seconds
+[2026-12-07T12:48:25.430+0000] {processor.py:186} INFO - Started process (PID=5633) to work on /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:48:25.434+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/spike_news_dag.py for tasks to queue
+[2026-12-07T12:48:25.442+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:48:25.441+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:48:26.005+0000] {processor.py:925} INFO - DAG(s) 'spike_news_pipeline' retrieved from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:48:26.054+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:48:26.054+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:48:26.096+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:48:26.095+0000] {dag.py:4180} INFO - Setting next_dagrun for spike_news_pipeline to 2026-12-04 22:20:00+00:00, run_after=2026-12-07 22:20:00+00:00
+[2026-12-07T12:48:26.134+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/spike_news_dag.py took 0.722 seconds
+[2026-12-07T12:48:56.506+0000] {processor.py:186} INFO - Started process (PID=5657) to work on /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:48:56.509+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/spike_news_dag.py for tasks to queue
+[2026-12-07T12:48:56.513+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:48:56.513+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:48:57.087+0000] {processor.py:925} INFO - DAG(s) 'spike_news_pipeline' retrieved from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:48:57.141+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:48:57.141+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:48:57.186+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:48:57.185+0000] {dag.py:4180} INFO - Setting next_dagrun for spike_news_pipeline to 2026-12-04 22:20:00+00:00, run_after=2026-12-07 22:20:00+00:00
+[2026-12-07T12:48:57.231+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/spike_news_dag.py took 0.738 seconds
+[2026-12-07T12:49:27.847+0000] {processor.py:186} INFO - Started process (PID=5681) to work on /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:49:27.851+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/spike_news_dag.py for tasks to queue
+[2026-12-07T12:49:27.864+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:49:27.863+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:49:28.496+0000] {processor.py:925} INFO - DAG(s) 'spike_news_pipeline' retrieved from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:49:28.540+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:49:28.540+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:49:28.577+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:49:28.577+0000] {dag.py:4180} INFO - Setting next_dagrun for spike_news_pipeline to 2026-12-04 22:20:00+00:00, run_after=2026-12-07 22:20:00+00:00
+[2026-12-07T12:49:28.613+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/spike_news_dag.py took 0.786 seconds
+[2026-12-07T12:49:59.060+0000] {processor.py:186} INFO - Started process (PID=5705) to work on /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:49:59.064+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/spike_news_dag.py for tasks to queue
+[2026-12-07T12:49:59.073+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:49:59.073+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:49:59.667+0000] {processor.py:925} INFO - DAG(s) 'spike_news_pipeline' retrieved from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:49:59.713+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:49:59.713+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:49:59.752+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:49:59.752+0000] {dag.py:4180} INFO - Setting next_dagrun for spike_news_pipeline to 2026-12-04 22:20:00+00:00, run_after=2026-12-07 22:20:00+00:00
+[2026-12-07T12:49:59.782+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/spike_news_dag.py took 0.741 seconds
+[2026-12-07T12:50:30.015+0000] {processor.py:186} INFO - Started process (PID=5732) to work on /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:50:30.018+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/spike_news_dag.py for tasks to queue
+[2026-12-07T12:50:30.026+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:50:30.025+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:50:30.703+0000] {processor.py:925} INFO - DAG(s) 'spike_news_pipeline' retrieved from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:50:30.750+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:50:30.750+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:50:30.807+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:50:30.807+0000] {dag.py:4180} INFO - Setting next_dagrun for spike_news_pipeline to 2026-12-04 22:20:00+00:00, run_after=2026-12-07 22:20:00+00:00
+[2026-12-07T12:50:30.849+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/spike_news_dag.py took 0.849 seconds
+[2026-12-07T12:51:01.329+0000] {processor.py:186} INFO - Started process (PID=5756) to work on /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:51:01.333+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/spike_news_dag.py for tasks to queue
+[2026-12-07T12:51:01.341+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:51:01.340+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:51:02.031+0000] {processor.py:925} INFO - DAG(s) 'spike_news_pipeline' retrieved from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:51:02.089+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:51:02.089+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:51:02.131+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:51:02.130+0000] {dag.py:4180} INFO - Setting next_dagrun for spike_news_pipeline to 2026-12-04 22:20:00+00:00, run_after=2026-12-07 22:20:00+00:00
+[2026-12-07T12:51:02.161+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/spike_news_dag.py took 0.856 seconds
+[2026-12-07T12:51:32.541+0000] {processor.py:186} INFO - Started process (PID=5780) to work on /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:51:32.543+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/spike_news_dag.py for tasks to queue
+[2026-12-07T12:51:32.549+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:51:32.548+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:51:33.192+0000] {processor.py:925} INFO - DAG(s) 'spike_news_pipeline' retrieved from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:51:33.239+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:51:33.239+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:51:33.273+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:51:33.273+0000] {dag.py:4180} INFO - Setting next_dagrun for spike_news_pipeline to 2026-12-04 22:20:00+00:00, run_after=2026-12-07 22:20:00+00:00
+[2026-12-07T12:51:33.306+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/spike_news_dag.py took 0.777 seconds
+[2026-12-07T12:52:03.673+0000] {processor.py:186} INFO - Started process (PID=5804) to work on /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:52:03.675+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/spike_news_dag.py for tasks to queue
+[2026-12-07T12:52:03.680+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:52:03.679+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:52:04.258+0000] {processor.py:925} INFO - DAG(s) 'spike_news_pipeline' retrieved from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:52:04.301+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:52:04.301+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:52:04.341+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:52:04.340+0000] {dag.py:4180} INFO - Setting next_dagrun for spike_news_pipeline to 2026-12-04 22:20:00+00:00, run_after=2026-12-07 22:20:00+00:00
+[2026-12-07T12:52:04.370+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/spike_news_dag.py took 0.707 seconds
+[2026-12-07T12:52:34.918+0000] {processor.py:186} INFO - Started process (PID=5828) to work on /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:52:34.920+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/spike_news_dag.py for tasks to queue
+[2026-12-07T12:52:34.927+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:52:34.926+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:52:35.490+0000] {processor.py:925} INFO - DAG(s) 'spike_news_pipeline' retrieved from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:52:35.546+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:52:35.546+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:52:35.591+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:52:35.591+0000] {dag.py:4180} INFO - Setting next_dagrun for spike_news_pipeline to 2026-12-04 22:20:00+00:00, run_after=2026-12-07 22:20:00+00:00
+[2026-12-07T12:52:35.627+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/spike_news_dag.py took 0.725 seconds
+[2026-12-07T12:53:06.027+0000] {processor.py:186} INFO - Started process (PID=5852) to work on /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:53:06.029+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/spike_news_dag.py for tasks to queue
+[2026-12-07T12:53:06.033+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:53:06.033+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:53:06.573+0000] {processor.py:925} INFO - DAG(s) 'spike_news_pipeline' retrieved from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:53:06.627+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:53:06.627+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:53:06.665+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:53:06.664+0000] {dag.py:4180} INFO - Setting next_dagrun for spike_news_pipeline to 2026-12-04 22:20:00+00:00, run_after=2026-12-07 22:20:00+00:00
+[2026-12-07T12:53:06.695+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/spike_news_dag.py took 0.680 seconds
+[2026-12-07T12:53:37.225+0000] {processor.py:186} INFO - Started process (PID=5876) to work on /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:53:37.228+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/spike_news_dag.py for tasks to queue
+[2026-12-07T12:53:37.234+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:53:37.234+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:53:37.950+0000] {processor.py:925} INFO - DAG(s) 'spike_news_pipeline' retrieved from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:53:38.041+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:53:38.040+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:53:38.174+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:53:38.174+0000] {dag.py:4180} INFO - Setting next_dagrun for spike_news_pipeline to 2026-12-04 22:20:00+00:00, run_after=2026-12-07 22:20:00+00:00
+[2026-12-07T12:53:38.216+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/spike_news_dag.py took 1.006 seconds
+[2026-12-07T12:54:08.861+0000] {processor.py:186} INFO - Started process (PID=5900) to work on /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:54:08.863+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/spike_news_dag.py for tasks to queue
+[2026-12-07T12:54:08.868+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:54:08.867+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:54:09.486+0000] {processor.py:925} INFO - DAG(s) 'spike_news_pipeline' retrieved from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:54:09.536+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:54:09.535+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:54:09.573+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:54:09.572+0000] {dag.py:4180} INFO - Setting next_dagrun for spike_news_pipeline to 2026-12-04 22:20:00+00:00, run_after=2026-12-07 22:20:00+00:00
+[2026-12-07T12:54:09.605+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/spike_news_dag.py took 0.756 seconds
+[2026-12-07T12:54:40.051+0000] {processor.py:186} INFO - Started process (PID=5924) to work on /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:54:40.054+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/spike_news_dag.py for tasks to queue
+[2026-12-07T12:54:40.059+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:54:40.058+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:54:40.617+0000] {processor.py:925} INFO - DAG(s) 'spike_news_pipeline' retrieved from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:54:40.664+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:54:40.664+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:54:40.701+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:54:40.701+0000] {dag.py:4180} INFO - Setting next_dagrun for spike_news_pipeline to 2026-12-04 22:20:00+00:00, run_after=2026-12-07 22:20:00+00:00
+[2026-12-07T12:54:40.731+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/spike_news_dag.py took 0.693 seconds
+[2026-12-07T12:55:10.909+0000] {processor.py:186} INFO - Started process (PID=5948) to work on /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:55:10.913+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/spike_news_dag.py for tasks to queue
+[2026-12-07T12:55:10.924+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:55:10.923+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:55:11.531+0000] {processor.py:925} INFO - DAG(s) 'spike_news_pipeline' retrieved from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:55:11.577+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:55:11.577+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:55:11.614+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:55:11.614+0000] {dag.py:4180} INFO - Setting next_dagrun for spike_news_pipeline to 2026-12-04 22:20:00+00:00, run_after=2026-12-07 22:20:00+00:00
+[2026-12-07T12:55:11.643+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/spike_news_dag.py took 0.756 seconds
+[2026-12-07T12:55:42.081+0000] {processor.py:186} INFO - Started process (PID=5972) to work on /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:55:42.083+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/spike_news_dag.py for tasks to queue
+[2026-12-07T12:55:42.090+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:55:42.089+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:55:42.651+0000] {processor.py:925} INFO - DAG(s) 'spike_news_pipeline' retrieved from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:55:42.703+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:55:42.702+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:55:42.746+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:55:42.745+0000] {dag.py:4180} INFO - Setting next_dagrun for spike_news_pipeline to 2026-12-04 22:20:00+00:00, run_after=2026-12-07 22:20:00+00:00
+[2026-12-07T12:55:42.798+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/spike_news_dag.py took 0.730 seconds
+[2026-12-07T12:56:13.109+0000] {processor.py:186} INFO - Started process (PID=5996) to work on /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:56:13.112+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/spike_news_dag.py for tasks to queue
+[2026-12-07T12:56:13.117+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:56:13.116+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:56:13.804+0000] {processor.py:925} INFO - DAG(s) 'spike_news_pipeline' retrieved from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:56:13.863+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:56:13.862+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:56:13.912+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:56:13.912+0000] {dag.py:4180} INFO - Setting next_dagrun for spike_news_pipeline to 2026-12-04 22:20:00+00:00, run_after=2026-12-07 22:20:00+00:00
+[2026-12-07T12:56:13.948+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/spike_news_dag.py took 0.851 seconds
+[2026-12-07T12:56:44.469+0000] {processor.py:186} INFO - Started process (PID=6020) to work on /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:56:44.472+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/spike_news_dag.py for tasks to queue
+[2026-12-07T12:56:44.479+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:56:44.479+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:56:45.041+0000] {processor.py:925} INFO - DAG(s) 'spike_news_pipeline' retrieved from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:56:45.085+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:56:45.084+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:56:45.121+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:56:45.120+0000] {dag.py:4180} INFO - Setting next_dagrun for spike_news_pipeline to 2026-12-04 22:20:00+00:00, run_after=2026-12-07 22:20:00+00:00
+[2026-12-07T12:56:45.150+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/spike_news_dag.py took 0.693 seconds
+[2026-12-07T12:57:15.581+0000] {processor.py:186} INFO - Started process (PID=6044) to work on /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:57:15.584+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/spike_news_dag.py for tasks to queue
+[2026-12-07T12:57:15.592+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:57:15.592+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:57:16.219+0000] {processor.py:925} INFO - DAG(s) 'spike_news_pipeline' retrieved from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:57:16.268+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:57:16.267+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:57:16.306+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:57:16.306+0000] {dag.py:4180} INFO - Setting next_dagrun for spike_news_pipeline to 2026-12-04 22:20:00+00:00, run_after=2026-12-07 22:20:00+00:00
+[2026-12-07T12:57:16.345+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/spike_news_dag.py took 0.780 seconds
+[2026-12-07T12:57:46.794+0000] {processor.py:186} INFO - Started process (PID=6068) to work on /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:57:46.797+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/spike_news_dag.py for tasks to queue
+[2026-12-07T12:57:46.802+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:57:46.801+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:57:47.295+0000] {processor.py:925} INFO - DAG(s) 'spike_news_pipeline' retrieved from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:57:47.340+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:57:47.339+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:57:47.375+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:57:47.375+0000] {dag.py:4180} INFO - Setting next_dagrun for spike_news_pipeline to 2026-12-04 22:20:00+00:00, run_after=2026-12-07 22:20:00+00:00
+[2026-12-07T12:57:47.402+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/spike_news_dag.py took 0.620 seconds
+[2026-12-07T12:58:18.090+0000] {processor.py:186} INFO - Started process (PID=6093) to work on /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:58:18.093+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/spike_news_dag.py for tasks to queue
+[2026-12-07T12:58:18.099+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:58:18.098+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:58:18.711+0000] {processor.py:925} INFO - DAG(s) 'spike_news_pipeline' retrieved from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:58:18.758+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:58:18.757+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:58:18.793+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:58:18.792+0000] {dag.py:4180} INFO - Setting next_dagrun for spike_news_pipeline to 2026-12-04 22:20:00+00:00, run_after=2026-12-07 22:20:00+00:00
+[2026-12-07T12:58:18.823+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/spike_news_dag.py took 0.748 seconds
+[2026-12-07T12:58:49.306+0000] {processor.py:186} INFO - Started process (PID=6117) to work on /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:58:49.308+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/spike_news_dag.py for tasks to queue
+[2026-12-07T12:58:49.313+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:58:49.312+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:58:49.873+0000] {processor.py:925} INFO - DAG(s) 'spike_news_pipeline' retrieved from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:58:49.918+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:58:49.917+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:58:49.968+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:58:49.968+0000] {dag.py:4180} INFO - Setting next_dagrun for spike_news_pipeline to 2026-12-04 22:20:00+00:00, run_after=2026-12-07 22:20:00+00:00
+[2026-12-07T12:58:49.998+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/spike_news_dag.py took 0.708 seconds
+[2026-12-07T12:59:20.273+0000] {processor.py:186} INFO - Started process (PID=6137) to work on /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:59:20.275+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/spike_news_dag.py for tasks to queue
+[2026-12-07T12:59:20.283+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:59:20.279+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:59:21.102+0000] {processor.py:925} INFO - DAG(s) 'spike_news_pipeline' retrieved from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:59:21.158+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:59:21.158+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:59:21.209+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:59:21.209+0000] {dag.py:4180} INFO - Setting next_dagrun for spike_news_pipeline to 2026-12-04 22:20:00+00:00, run_after=2026-12-07 22:20:00+00:00
+[2026-12-07T12:59:21.245+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/spike_news_dag.py took 0.987 seconds
+[2026-12-07T12:59:51.529+0000] {processor.py:186} INFO - Started process (PID=6161) to work on /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:59:51.531+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/spike_news_dag.py for tasks to queue
+[2026-12-07T12:59:51.537+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:59:51.537+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:59:52.037+0000] {processor.py:925} INFO - DAG(s) 'spike_news_pipeline' retrieved from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T12:59:52.095+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:59:52.094+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:59:52.143+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:59:52.142+0000] {dag.py:4180} INFO - Setting next_dagrun for spike_news_pipeline to 2026-12-04 22:20:00+00:00, run_after=2026-12-07 22:20:00+00:00
+[2026-12-07T12:59:52.181+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/spike_news_dag.py took 0.663 seconds
+[2026-12-07T13:00:22.585+0000] {processor.py:186} INFO - Started process (PID=6185) to work on /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T13:00:22.587+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/spike_news_dag.py for tasks to queue
+[2026-12-07T13:00:22.592+0000] {logging_mixin.py:190} INFO - [2026-12-07T13:00:22.591+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T13:00:23.164+0000] {processor.py:925} INFO - DAG(s) 'spike_news_pipeline' retrieved from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T13:00:23.222+0000] {logging_mixin.py:190} INFO - [2026-12-07T13:00:23.221+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T13:00:23.274+0000] {logging_mixin.py:190} INFO - [2026-12-07T13:00:23.274+0000] {dag.py:4180} INFO - Setting next_dagrun for spike_news_pipeline to 2026-12-04 22:20:00+00:00, run_after=2026-12-07 22:20:00+00:00
+[2026-12-07T13:00:23.307+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/spike_news_dag.py took 0.737 seconds
+[2026-12-07T13:00:54.129+0000] {processor.py:186} INFO - Started process (PID=6209) to work on /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T13:00:54.133+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/spike_news_dag.py for tasks to queue
+[2026-12-07T13:00:54.140+0000] {logging_mixin.py:190} INFO - [2026-12-07T13:00:54.139+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T13:00:54.854+0000] {processor.py:925} INFO - DAG(s) 'spike_news_pipeline' retrieved from /opt/airflow/dags/spike_news_dag.py
+[2026-12-07T13:00:54.897+0000] {logging_mixin.py:190} INFO - [2026-12-07T13:00:54.897+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T13:00:54.949+0000] {logging_mixin.py:190} INFO - [2026-12-07T13:00:54.948+0000] {dag.py:4180} INFO - Setting next_dagrun for spike_news_pipeline to 2026-12-04 22:20:00+00:00, run_after=2026-12-07 22:20:00+00:00
+[2026-12-07T13:00:54.985+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/spike_news_dag.py took 0.877 seconds

@@ -1,0 +1,20 @@
+[2026-12-04T22:19:17.860+0000] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2026-12-04T22:19:17.937+0000] {taskinstance.py:2614} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: egypt_fx_pipeline.ingest_fx_rates scheduled__2026-12-03T22:10:00+00:00 [queued]>
+[2026-12-04T22:19:17.976+0000] {taskinstance.py:2614} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: egypt_fx_pipeline.ingest_fx_rates scheduled__2026-12-03T22:10:00+00:00 [queued]>
+[2026-12-04T22:19:17.981+0000] {taskinstance.py:2867} INFO - Starting attempt 1 of 2
+[2026-12-04T22:19:18.060+0000] {taskinstance.py:2890} INFO - Executing <Task(PythonOperator): ingest_fx_rates> on 2026-12-03 22:10:00+00:00
+[2026-12-04T22:19:18.103+0000] {standard_task_runner.py:72} INFO - Started process 954 to run task
+[2026-12-04T22:19:18.118+0000] {standard_task_runner.py:104} INFO - Running: ['***', 'tasks', 'run', 'egypt_fx_pipeline', 'ingest_fx_rates', 'scheduled__2026-12-03T22:10:00+00:00', '--job-id', '38', '--raw', '--subdir', 'DAGS_FOLDER/egypt_fx_dag.py', '--cfg-path', '/tmp/tmpw3nz2cvr']
+[2026-12-04T22:19:18.161+0000] {standard_task_runner.py:105} INFO - Job 38: Subtask ingest_fx_rates
+[2026-12-04T22:19:18.460+0000] {task_command.py:467} INFO - Running <TaskInstance: egypt_fx_pipeline.ingest_fx_rates scheduled__2026-12-03T22:10:00+00:00 [running]> on host a30f6c2a9a17
+[2026-12-04T22:19:19.082+0000] {taskinstance.py:3134} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='data_engineering' AIRFLOW_CTX_DAG_ID='egypt_fx_pipeline' AIRFLOW_CTX_TASK_ID='ingest_fx_rates' AIRFLOW_CTX_EXECUTION_DATE='2026-12-03T22:10:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-12-03T22:10:00+00:00'
+[2026-12-04T22:19:19.496+0000] {taskinstance.py:732} INFO - ::endgroup::
+[2026-12-04T22:19:20.365+0000] {fx.py:39} INFO - [USD/EGP] Calling FX_DAILY...
+[2026-12-04T22:19:21.751+0000] {fx.py:125} INFO - [USD/EGP] saved 100 days. Latest 2026-12-03: 53.7700
+[2026-12-04T22:19:21.826+0000] {python.py:240} INFO - Done. Returned value was: True
+[2026-12-04T22:19:22.157+0000] {taskinstance.py:341} INFO - ::group::Post task execution logs
+[2026-12-04T22:19:22.269+0000] {taskinstance.py:353} INFO - Marking task as SUCCESS. dag_id=egypt_fx_pipeline, task_id=ingest_fx_rates, run_id=scheduled__2026-12-03T22:10:00+00:00, execution_date=20261203T221000, start_date=20261204T221917, end_date=20261204T221922
+[2026-12-04T22:19:23.060+0000] {local_task_job_runner.py:266} INFO - Task exited with return code 0
+[2026-12-04T22:19:23.208+0000] {standard_task_runner.py:217} INFO - Process not found (most likely exited), stop collecting metrics
+[2026-12-04T22:19:23.376+0000] {taskinstance.py:3901} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2026-12-04T22:19:23.619+0000] {local_task_job_runner.py:245} INFO - ::endgroup::

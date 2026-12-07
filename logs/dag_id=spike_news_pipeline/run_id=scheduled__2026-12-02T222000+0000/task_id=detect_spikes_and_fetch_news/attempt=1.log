@@ -1,0 +1,19 @@
+[2026-12-04T17:30:18.060+0000] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2026-12-04T17:30:18.094+0000] {taskinstance.py:2614} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: spike_news_pipeline.detect_spikes_and_fetch_news scheduled__2026-12-02T22:20:00+00:00 [queued]>
+[2026-12-04T17:30:18.108+0000] {taskinstance.py:2614} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: spike_news_pipeline.detect_spikes_and_fetch_news scheduled__2026-12-02T22:20:00+00:00 [queued]>
+[2026-12-04T17:30:18.110+0000] {taskinstance.py:2867} INFO - Starting attempt 1 of 2
+[2026-12-04T17:30:18.131+0000] {taskinstance.py:2890} INFO - Executing <Task(PythonOperator): detect_spikes_and_fetch_news> on 2026-12-02 22:20:00+00:00
+[2026-12-04T17:30:18.140+0000] {standard_task_runner.py:72} INFO - Started process 233 to run task
+[2026-12-04T17:30:18.148+0000] {standard_task_runner.py:104} INFO - Running: ['***', 'tasks', 'run', 'spike_news_pipeline', 'detect_spikes_and_fetch_news', 'scheduled__2026-12-02T22:20:00+00:00', '--job-id', '33', '--raw', '--subdir', 'DAGS_FOLDER/spike_news_dag.py', '--cfg-path', '/tmp/tmpv5j6d_pq']
+[2026-12-04T17:30:18.155+0000] {standard_task_runner.py:105} INFO - Job 33: Subtask detect_spikes_and_fetch_news
+[2026-12-04T17:30:18.268+0000] {task_command.py:467} INFO - Running <TaskInstance: spike_news_pipeline.detect_spikes_and_fetch_news scheduled__2026-12-02T22:20:00+00:00 [running]> on host a30f6c2a9a17
+[2026-12-04T17:30:18.430+0000] {taskinstance.py:3134} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='data_engineering' AIRFLOW_CTX_DAG_ID='spike_news_pipeline' AIRFLOW_CTX_TASK_ID='detect_spikes_and_fetch_news' AIRFLOW_CTX_EXECUTION_DATE='2026-12-02T22:20:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-12-02T22:20:00+00:00'
+[2026-12-04T17:30:18.434+0000] {taskinstance.py:732} INFO - ::endgroup::
+[2026-12-04T17:30:18.554+0000] {news.py:181} INFO - Spikes detected: 13
+[2026-12-04T17:30:18.564+0000] {news.py:189} INFO - Spikes still without news: 0
+[2026-12-04T17:30:18.571+0000] {python.py:240} INFO - Done. Returned value was: spikes=13, news fetched for 0 spike(s)
+[2026-12-04T17:30:18.640+0000] {taskinstance.py:341} INFO - ::group::Post task execution logs
+[2026-12-04T17:30:18.644+0000] {taskinstance.py:353} INFO - Marking task as SUCCESS. dag_id=spike_news_pipeline, task_id=detect_spikes_and_fetch_news, run_id=scheduled__2026-12-02T22:20:00+00:00, execution_date=20261202T222000, start_date=20261204T173018, end_date=20261204T173018
+[2026-12-04T17:30:18.726+0000] {local_task_job_runner.py:266} INFO - Task exited with return code 0
+[2026-12-04T17:30:18.755+0000] {taskinstance.py:3901} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2026-12-04T17:30:18.760+0000] {local_task_job_runner.py:245} INFO - ::endgroup::

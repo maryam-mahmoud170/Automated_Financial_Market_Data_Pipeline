@@ -1,0 +1,19 @@
+[2026-12-01T23:23:32.550+0000] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2026-12-01T23:23:32.585+0000] {taskinstance.py:2614} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: automated_financial_market_pipeline.generate_data_quality_report scheduled__2026-11-30T22:00:00+00:00 [queued]>
+[2026-12-01T23:23:32.604+0000] {taskinstance.py:2614} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: automated_financial_market_pipeline.generate_data_quality_report scheduled__2026-11-30T22:00:00+00:00 [queued]>
+[2026-12-01T23:23:32.606+0000] {taskinstance.py:2867} INFO - Starting attempt 1 of 3
+[2026-12-01T23:23:32.626+0000] {taskinstance.py:2890} INFO - Executing <Task(PythonOperator): generate_data_quality_report> on 2026-11-30 22:00:00+00:00
+[2026-12-01T23:23:32.635+0000] {standard_task_runner.py:72} INFO - Started process 3062 to run task
+[2026-12-01T23:23:32.654+0000] {standard_task_runner.py:104} INFO - Running: ['***', 'tasks', 'run', 'automated_financial_market_pipeline', 'generate_data_quality_report', 'scheduled__2026-11-30T22:00:00+00:00', '--job-id', '16', '--raw', '--subdir', 'DAGS_FOLDER/market_data_dag.py', '--cfg-path', '/tmp/tmpfthsphmb']
+[2026-12-01T23:23:32.681+0000] {standard_task_runner.py:105} INFO - Job 16: Subtask generate_data_quality_report
+[2026-12-01T23:23:32.794+0000] {task_command.py:467} INFO - Running <TaskInstance: automated_financial_market_pipeline.generate_data_quality_report scheduled__2026-11-30T22:00:00+00:00 [running]> on host 1a9d6436b602
+[2026-12-01T23:23:32.990+0000] {taskinstance.py:3134} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='data_engineering' AIRFLOW_CTX_DAG_ID='automated_financial_market_pipeline' AIRFLOW_CTX_TASK_ID='generate_data_quality_report' AIRFLOW_CTX_EXECUTION_DATE='2026-11-30T22:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-11-30T22:00:00+00:00'
+[2026-12-01T23:23:32.993+0000] {taskinstance.py:732} INFO - ::endgroup::
+[2026-12-01T23:23:33.018+0000] {quality_checks.py:12} INFO - Running data-quality checks...
+[2026-12-01T23:23:33.092+0000] {quality_checks.py:76} INFO - Data-quality report saved to /opt/***/docs/data_quality_report.md
+[2026-12-01T23:23:33.096+0000] {python.py:240} INFO - Done. Returned value was: None
+[2026-12-01T23:23:33.116+0000] {taskinstance.py:341} INFO - ::group::Post task execution logs
+[2026-12-01T23:23:33.118+0000] {taskinstance.py:353} INFO - Marking task as SUCCESS. dag_id=automated_financial_market_pipeline, task_id=generate_data_quality_report, run_id=scheduled__2026-11-30T22:00:00+00:00, execution_date=20261130T220000, start_date=20261201T232332, end_date=20261201T232333
+[2026-12-01T23:23:33.200+0000] {local_task_job_runner.py:266} INFO - Task exited with return code 0
+[2026-12-01T23:23:33.232+0000] {taskinstance.py:3901} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2026-12-01T23:23:33.237+0000] {local_task_job_runner.py:245} INFO - ::endgroup::

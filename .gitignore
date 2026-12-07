@@ -1,0 +1,21 @@
+# --- Secrets and personal data (never commit) ---
+.env
+src/clients.json
+
+# --- Python ---
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# --- Logs and local leftovers ---
+logs/*.log
+!logs/.gitkeep
+build_log.txt
+dashboard_backup.py
+*.bak
+
+# --- Editor / OS ---
+.vscode/
+.DS_Store
+Thumbs.db

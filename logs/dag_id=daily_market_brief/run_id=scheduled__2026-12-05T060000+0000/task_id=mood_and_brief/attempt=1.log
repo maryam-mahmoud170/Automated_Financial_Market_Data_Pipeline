@@ -1,0 +1,32 @@
+[2026-12-07T12:25:34.357+0000] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2026-12-07T12:25:34.490+0000] {taskinstance.py:2614} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: daily_market_brief.mood_and_brief scheduled__2026-12-05T06:00:00+00:00 [queued]>
+[2026-12-07T12:25:34.553+0000] {taskinstance.py:2614} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: daily_market_brief.mood_and_brief scheduled__2026-12-05T06:00:00+00:00 [queued]>
+[2026-12-07T12:25:34.708+0000] {taskinstance.py:2867} INFO - Starting attempt 1 of 2
+[2026-12-07T12:25:34.805+0000] {taskinstance.py:2890} INFO - Executing <Task(PythonOperator): mood_and_brief> on 2026-12-05 06:00:00+00:00
+[2026-12-07T12:25:34.882+0000] {standard_task_runner.py:104} INFO - Running: ['***', 'tasks', 'run', 'daily_market_brief', 'mood_and_brief', 'scheduled__2026-12-05T06:00:00+00:00', '--job-id', '51', '--raw', '--subdir', 'DAGS_FOLDER/daily_brief_dag.py', '--cfg-path', '/tmp/tmpgf1crpzb']
+[2026-12-07T12:25:34.871+0000] {standard_task_runner.py:72} INFO - Started process 4603 to run task
+[2026-12-07T12:25:34.907+0000] {standard_task_runner.py:105} INFO - Job 51: Subtask mood_and_brief
+[2026-12-07T12:25:35.308+0000] {task_command.py:467} INFO - Running <TaskInstance: daily_market_brief.mood_and_brief scheduled__2026-12-05T06:00:00+00:00 [running]> on host d3b5265a07d6
+[2026-12-07T12:25:36.321+0000] {taskinstance.py:3134} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='data_engineering' AIRFLOW_CTX_DAG_ID='daily_market_brief' AIRFLOW_CTX_TASK_ID='mood_and_brief' AIRFLOW_CTX_EXECUTION_DATE='2026-12-05T06:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-12-05T06:00:00+00:00'
+[2026-12-07T12:25:36.361+0000] {taskinstance.py:732} INFO - ::endgroup::
+[2026-12-07T12:25:37.601+0000] {mood.py:72} INFO - Saved 312 mood rows to market_mood
+[2026-12-07T12:25:37.854+0000] {daily_brief.py:139} WARNING - client #2: needs a valid email or telegram_chat_id - skipped
+[2026-12-07T12:25:39.485+0000] {daily_brief.py:245} ERROR - owner telegram failed: Telegram 403: Forbidden: the bot can't send messages to the bot
+[2026-12-07T12:25:40.022+0000] {daily_brief.py:274} INFO - Daily brief: 1 delivered, 1 failed
+[2026-12-07T12:25:42.064+0000] {python.py:240} INFO - Done. Returned value was: Hi,
+
+Here is your market brief for Fri, 04 Dec 2026.
+
+AAPL   -0.3%   Neutral (63)
+GOOGL  -2.2%   Fear (8)
+MSFT   -3.7%   Fear (9)
+
+Prices are from the latest completed trading day. Generated 2026-12-07 12:25 UTC.
+For information only - not investment advice.
+
+- Market Brief
+[2026-12-07T12:25:42.254+0000] {taskinstance.py:341} INFO - ::group::Post task execution logs
+[2026-12-07T12:25:42.273+0000] {taskinstance.py:353} INFO - Marking task as SUCCESS. dag_id=daily_market_brief, task_id=mood_and_brief, run_id=scheduled__2026-12-05T06:00:00+00:00, execution_date=20261205T060000, start_date=20261207T122534, end_date=20261207T122542
+[2026-12-07T12:25:42.975+0000] {local_task_job_runner.py:266} INFO - Task exited with return code 0
+[2026-12-07T12:25:43.117+0000] {taskinstance.py:3901} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2026-12-07T12:25:43.171+0000] {local_task_job_runner.py:245} INFO - ::endgroup::

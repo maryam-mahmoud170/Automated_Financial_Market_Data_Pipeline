@@ -1,0 +1,462 @@
+[2026-12-07T12:25:29.486+0000] {processor.py:186} INFO - Started process (PID=4595) to work on /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:25:29.492+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/market_data_dag.py for tasks to queue
+[2026-12-07T12:25:29.515+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:25:29.514+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:25:42.837+0000] {processor.py:925} INFO - DAG(s) 'automated_financial_market_pipeline' retrieved from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:25:43.017+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:25:43.016+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:25:43.125+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:25:43.115+0000] {dag.py:4180} INFO - Setting next_dagrun for automated_financial_market_pipeline to 2026-12-04 22:00:00+00:00, run_after=2026-12-07 22:00:00+00:00
+[2026-12-07T12:25:43.221+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/market_data_dag.py took 13.765 seconds
+[2026-12-07T12:26:13.477+0000] {processor.py:186} INFO - Started process (PID=4625) to work on /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:26:13.482+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/market_data_dag.py for tasks to queue
+[2026-12-07T12:26:13.500+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:26:13.499+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:26:16.387+0000] {processor.py:925} INFO - DAG(s) 'automated_financial_market_pipeline' retrieved from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:26:16.438+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:26:16.437+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:26:16.516+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:26:16.515+0000] {dag.py:4180} INFO - Setting next_dagrun for automated_financial_market_pipeline to 2026-12-04 22:00:00+00:00, run_after=2026-12-07 22:00:00+00:00
+[2026-12-07T12:26:16.580+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/market_data_dag.py took 3.122 seconds
+[2026-12-07T12:26:47.213+0000] {processor.py:186} INFO - Started process (PID=4649) to work on /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:26:47.216+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/market_data_dag.py for tasks to queue
+[2026-12-07T12:26:47.222+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:26:47.221+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:26:48.722+0000] {processor.py:925} INFO - DAG(s) 'automated_financial_market_pipeline' retrieved from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:26:48.764+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:26:48.763+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:26:48.802+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:26:48.802+0000] {dag.py:4180} INFO - Setting next_dagrun for automated_financial_market_pipeline to 2026-12-04 22:00:00+00:00, run_after=2026-12-07 22:00:00+00:00
+[2026-12-07T12:26:48.858+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/market_data_dag.py took 1.661 seconds
+[2026-12-07T12:27:19.602+0000] {processor.py:186} INFO - Started process (PID=4673) to work on /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:27:19.623+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/market_data_dag.py for tasks to queue
+[2026-12-07T12:27:19.630+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:27:19.629+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:27:21.917+0000] {processor.py:925} INFO - DAG(s) 'automated_financial_market_pipeline' retrieved from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:27:22.013+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:27:22.011+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:27:22.081+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:27:22.081+0000] {dag.py:4180} INFO - Setting next_dagrun for automated_financial_market_pipeline to 2026-12-04 22:00:00+00:00, run_after=2026-12-07 22:00:00+00:00
+[2026-12-07T12:27:22.123+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/market_data_dag.py took 2.532 seconds
+[2026-12-07T12:27:52.585+0000] {processor.py:186} INFO - Started process (PID=4697) to work on /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:27:52.589+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/market_data_dag.py for tasks to queue
+[2026-12-07T12:27:52.598+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:27:52.598+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:27:54.076+0000] {processor.py:925} INFO - DAG(s) 'automated_financial_market_pipeline' retrieved from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:27:54.161+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:27:54.160+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:27:54.229+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:27:54.228+0000] {dag.py:4180} INFO - Setting next_dagrun for automated_financial_market_pipeline to 2026-12-04 22:00:00+00:00, run_after=2026-12-07 22:00:00+00:00
+[2026-12-07T12:27:54.291+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/market_data_dag.py took 1.726 seconds
+[2026-12-07T12:28:24.798+0000] {processor.py:186} INFO - Started process (PID=4721) to work on /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:28:24.802+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/market_data_dag.py for tasks to queue
+[2026-12-07T12:28:24.829+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:28:24.827+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:28:27.734+0000] {processor.py:925} INFO - DAG(s) 'automated_financial_market_pipeline' retrieved from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:28:27.832+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:28:27.831+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:28:27.968+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:28:27.967+0000] {dag.py:4180} INFO - Setting next_dagrun for automated_financial_market_pipeline to 2026-12-04 22:00:00+00:00, run_after=2026-12-07 22:00:00+00:00
+[2026-12-07T12:28:28.056+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/market_data_dag.py took 3.276 seconds
+[2026-12-07T12:28:58.218+0000] {processor.py:186} INFO - Started process (PID=4745) to work on /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:28:58.220+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/market_data_dag.py for tasks to queue
+[2026-12-07T12:28:58.226+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:28:58.225+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:28:59.625+0000] {processor.py:925} INFO - DAG(s) 'automated_financial_market_pipeline' retrieved from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:28:59.713+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:28:59.712+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:28:59.771+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:28:59.771+0000] {dag.py:4180} INFO - Setting next_dagrun for automated_financial_market_pipeline to 2026-12-04 22:00:00+00:00, run_after=2026-12-07 22:00:00+00:00
+[2026-12-07T12:28:59.815+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/market_data_dag.py took 1.609 seconds
+[2026-12-07T12:29:30.185+0000] {processor.py:186} INFO - Started process (PID=4769) to work on /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:29:30.188+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/market_data_dag.py for tasks to queue
+[2026-12-07T12:29:30.193+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:29:30.191+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:29:31.416+0000] {processor.py:925} INFO - DAG(s) 'automated_financial_market_pipeline' retrieved from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:29:31.460+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:29:31.459+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:29:31.488+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:29:31.488+0000] {dag.py:4180} INFO - Setting next_dagrun for automated_financial_market_pipeline to 2026-12-04 22:00:00+00:00, run_after=2026-12-07 22:00:00+00:00
+[2026-12-07T12:29:31.521+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/market_data_dag.py took 1.348 seconds
+[2026-12-07T12:30:01.918+0000] {processor.py:186} INFO - Started process (PID=4793) to work on /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:30:01.921+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/market_data_dag.py for tasks to queue
+[2026-12-07T12:30:01.929+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:30:01.928+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:30:03.206+0000] {processor.py:925} INFO - DAG(s) 'automated_financial_market_pipeline' retrieved from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:30:03.241+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:30:03.241+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:30:03.269+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:30:03.269+0000] {dag.py:4180} INFO - Setting next_dagrun for automated_financial_market_pipeline to 2026-12-04 22:00:00+00:00, run_after=2026-12-07 22:00:00+00:00
+[2026-12-07T12:30:03.302+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/market_data_dag.py took 1.406 seconds
+[2026-12-07T12:30:33.543+0000] {processor.py:186} INFO - Started process (PID=4817) to work on /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:30:33.545+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/market_data_dag.py for tasks to queue
+[2026-12-07T12:30:33.550+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:30:33.549+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:30:35.127+0000] {processor.py:925} INFO - DAG(s) 'automated_financial_market_pipeline' retrieved from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:30:35.166+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:30:35.165+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:30:35.196+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:30:35.195+0000] {dag.py:4180} INFO - Setting next_dagrun for automated_financial_market_pipeline to 2026-12-04 22:00:00+00:00, run_after=2026-12-07 22:00:00+00:00
+[2026-12-07T12:30:35.227+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/market_data_dag.py took 1.707 seconds
+[2026-12-07T12:31:05.393+0000] {processor.py:186} INFO - Started process (PID=4841) to work on /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:31:05.395+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/market_data_dag.py for tasks to queue
+[2026-12-07T12:31:05.403+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:31:05.402+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:31:07.008+0000] {processor.py:925} INFO - DAG(s) 'automated_financial_market_pipeline' retrieved from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:31:07.050+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:31:07.050+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:31:07.080+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:31:07.080+0000] {dag.py:4180} INFO - Setting next_dagrun for automated_financial_market_pipeline to 2026-12-04 22:00:00+00:00, run_after=2026-12-07 22:00:00+00:00
+[2026-12-07T12:31:07.107+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/market_data_dag.py took 1.734 seconds
+[2026-12-07T12:31:37.474+0000] {processor.py:186} INFO - Started process (PID=4865) to work on /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:31:37.476+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/market_data_dag.py for tasks to queue
+[2026-12-07T12:31:37.482+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:31:37.481+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:31:38.989+0000] {processor.py:925} INFO - DAG(s) 'automated_financial_market_pipeline' retrieved from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:31:39.059+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:31:39.059+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:31:39.090+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:31:39.089+0000] {dag.py:4180} INFO - Setting next_dagrun for automated_financial_market_pipeline to 2026-12-04 22:00:00+00:00, run_after=2026-12-07 22:00:00+00:00
+[2026-12-07T12:31:39.122+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/market_data_dag.py took 1.660 seconds
+[2026-12-07T12:32:09.374+0000] {processor.py:186} INFO - Started process (PID=4889) to work on /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:32:09.377+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/market_data_dag.py for tasks to queue
+[2026-12-07T12:32:09.382+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:32:09.382+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:32:10.717+0000] {processor.py:925} INFO - DAG(s) 'automated_financial_market_pipeline' retrieved from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:32:10.760+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:32:10.760+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:32:10.798+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:32:10.798+0000] {dag.py:4180} INFO - Setting next_dagrun for automated_financial_market_pipeline to 2026-12-04 22:00:00+00:00, run_after=2026-12-07 22:00:00+00:00
+[2026-12-07T12:32:10.830+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/market_data_dag.py took 1.469 seconds
+[2026-12-07T12:32:41.249+0000] {processor.py:186} INFO - Started process (PID=4913) to work on /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:32:41.251+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/market_data_dag.py for tasks to queue
+[2026-12-07T12:32:41.259+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:32:41.259+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:32:42.527+0000] {processor.py:925} INFO - DAG(s) 'automated_financial_market_pipeline' retrieved from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:32:42.565+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:32:42.564+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:32:42.597+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:32:42.597+0000] {dag.py:4180} INFO - Setting next_dagrun for automated_financial_market_pipeline to 2026-12-04 22:00:00+00:00, run_after=2026-12-07 22:00:00+00:00
+[2026-12-07T12:32:42.625+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/market_data_dag.py took 1.387 seconds
+[2026-12-07T12:33:12.970+0000] {processor.py:186} INFO - Started process (PID=4937) to work on /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:33:12.973+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/market_data_dag.py for tasks to queue
+[2026-12-07T12:33:12.978+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:33:12.977+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:33:14.535+0000] {processor.py:925} INFO - DAG(s) 'automated_financial_market_pipeline' retrieved from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:33:14.576+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:33:14.576+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:33:14.622+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:33:14.622+0000] {dag.py:4180} INFO - Setting next_dagrun for automated_financial_market_pipeline to 2026-12-04 22:00:00+00:00, run_after=2026-12-07 22:00:00+00:00
+[2026-12-07T12:33:14.649+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/market_data_dag.py took 1.693 seconds
+[2026-12-07T12:33:44.814+0000] {processor.py:186} INFO - Started process (PID=4961) to work on /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:33:44.817+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/market_data_dag.py for tasks to queue
+[2026-12-07T12:33:44.824+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:33:44.823+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:33:46.985+0000] {processor.py:925} INFO - DAG(s) 'automated_financial_market_pipeline' retrieved from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:33:47.055+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:33:47.055+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:33:47.122+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:33:47.121+0000] {dag.py:4180} INFO - Setting next_dagrun for automated_financial_market_pipeline to 2026-12-04 22:00:00+00:00, run_after=2026-12-07 22:00:00+00:00
+[2026-12-07T12:33:47.153+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/market_data_dag.py took 2.355 seconds
+[2026-12-07T12:34:17.785+0000] {processor.py:186} INFO - Started process (PID=4985) to work on /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:34:17.787+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/market_data_dag.py for tasks to queue
+[2026-12-07T12:34:17.791+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:34:17.791+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:34:19.062+0000] {processor.py:925} INFO - DAG(s) 'automated_financial_market_pipeline' retrieved from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:34:19.098+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:34:19.098+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:34:19.149+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:34:19.148+0000] {dag.py:4180} INFO - Setting next_dagrun for automated_financial_market_pipeline to 2026-12-04 22:00:00+00:00, run_after=2026-12-07 22:00:00+00:00
+[2026-12-07T12:34:19.188+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/market_data_dag.py took 1.414 seconds
+[2026-12-07T12:34:49.922+0000] {processor.py:186} INFO - Started process (PID=5009) to work on /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:34:49.924+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/market_data_dag.py for tasks to queue
+[2026-12-07T12:34:49.929+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:34:49.929+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:34:51.166+0000] {processor.py:925} INFO - DAG(s) 'automated_financial_market_pipeline' retrieved from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:34:51.201+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:34:51.200+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:34:51.229+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:34:51.228+0000] {dag.py:4180} INFO - Setting next_dagrun for automated_financial_market_pipeline to 2026-12-04 22:00:00+00:00, run_after=2026-12-07 22:00:00+00:00
+[2026-12-07T12:34:51.266+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/market_data_dag.py took 1.358 seconds
+[2026-12-07T12:35:22.125+0000] {processor.py:186} INFO - Started process (PID=5033) to work on /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:35:22.128+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/market_data_dag.py for tasks to queue
+[2026-12-07T12:35:22.133+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:35:22.133+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:35:23.573+0000] {processor.py:925} INFO - DAG(s) 'automated_financial_market_pipeline' retrieved from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:35:23.613+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:35:23.612+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:35:23.646+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:35:23.646+0000] {dag.py:4180} INFO - Setting next_dagrun for automated_financial_market_pipeline to 2026-12-04 22:00:00+00:00, run_after=2026-12-07 22:00:00+00:00
+[2026-12-07T12:35:23.675+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/market_data_dag.py took 1.560 seconds
+[2026-12-07T12:35:53.931+0000] {processor.py:186} INFO - Started process (PID=5057) to work on /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:35:53.933+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/market_data_dag.py for tasks to queue
+[2026-12-07T12:35:53.937+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:35:53.937+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:35:55.327+0000] {processor.py:925} INFO - DAG(s) 'automated_financial_market_pipeline' retrieved from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:35:55.363+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:35:55.362+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:35:55.392+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:35:55.392+0000] {dag.py:4180} INFO - Setting next_dagrun for automated_financial_market_pipeline to 2026-12-04 22:00:00+00:00, run_after=2026-12-07 22:00:00+00:00
+[2026-12-07T12:35:55.426+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/market_data_dag.py took 1.506 seconds
+[2026-12-07T12:36:26.025+0000] {processor.py:186} INFO - Started process (PID=5085) to work on /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:36:26.028+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/market_data_dag.py for tasks to queue
+[2026-12-07T12:36:26.036+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:36:26.035+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:36:27.956+0000] {processor.py:925} INFO - DAG(s) 'automated_financial_market_pipeline' retrieved from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:36:28.007+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:36:28.007+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:36:28.071+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:36:28.069+0000] {dag.py:4180} INFO - Setting next_dagrun for automated_financial_market_pipeline to 2026-12-04 22:00:00+00:00, run_after=2026-12-07 22:00:00+00:00
+[2026-12-07T12:36:28.101+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/market_data_dag.py took 2.113 seconds
+[2026-12-07T12:36:58.496+0000] {processor.py:186} INFO - Started process (PID=5114) to work on /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:36:58.498+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/market_data_dag.py for tasks to queue
+[2026-12-07T12:36:58.506+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:36:58.505+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:37:00.227+0000] {processor.py:925} INFO - DAG(s) 'automated_financial_market_pipeline' retrieved from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:37:00.272+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:37:00.271+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:37:00.306+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:37:00.306+0000] {dag.py:4180} INFO - Setting next_dagrun for automated_financial_market_pipeline to 2026-12-04 22:00:00+00:00, run_after=2026-12-07 22:00:00+00:00
+[2026-12-07T12:37:00.336+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/market_data_dag.py took 1.856 seconds
+[2026-12-07T12:37:31.191+0000] {processor.py:186} INFO - Started process (PID=5144) to work on /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:37:31.193+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/market_data_dag.py for tasks to queue
+[2026-12-07T12:37:31.198+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:37:31.197+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:37:32.672+0000] {processor.py:925} INFO - DAG(s) 'automated_financial_market_pipeline' retrieved from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:37:32.711+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:37:32.710+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:37:32.743+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:37:32.743+0000] {dag.py:4180} INFO - Setting next_dagrun for automated_financial_market_pipeline to 2026-12-04 22:00:00+00:00, run_after=2026-12-07 22:00:00+00:00
+[2026-12-07T12:37:32.774+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/market_data_dag.py took 1.595 seconds
+[2026-12-07T12:38:03.030+0000] {processor.py:186} INFO - Started process (PID=5171) to work on /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:38:03.033+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/market_data_dag.py for tasks to queue
+[2026-12-07T12:38:03.038+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:38:03.038+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:38:04.314+0000] {processor.py:925} INFO - DAG(s) 'automated_financial_market_pipeline' retrieved from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:38:04.358+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:38:04.357+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:38:04.387+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:38:04.386+0000] {dag.py:4180} INFO - Setting next_dagrun for automated_financial_market_pipeline to 2026-12-04 22:00:00+00:00, run_after=2026-12-07 22:00:00+00:00
+[2026-12-07T12:38:04.413+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/market_data_dag.py took 1.395 seconds
+[2026-12-07T12:38:34.568+0000] {processor.py:186} INFO - Started process (PID=5195) to work on /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:38:34.572+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/market_data_dag.py for tasks to queue
+[2026-12-07T12:38:34.578+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:38:34.578+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:38:35.983+0000] {processor.py:925} INFO - DAG(s) 'automated_financial_market_pipeline' retrieved from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:38:36.042+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:38:36.041+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:38:36.085+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:38:36.085+0000] {dag.py:4180} INFO - Setting next_dagrun for automated_financial_market_pipeline to 2026-12-04 22:00:00+00:00, run_after=2026-12-07 22:00:00+00:00
+[2026-12-07T12:38:36.117+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/market_data_dag.py took 1.570 seconds
+[2026-12-07T12:39:06.528+0000] {processor.py:186} INFO - Started process (PID=5219) to work on /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:39:06.531+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/market_data_dag.py for tasks to queue
+[2026-12-07T12:39:06.538+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:39:06.536+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:39:07.921+0000] {processor.py:925} INFO - DAG(s) 'automated_financial_market_pipeline' retrieved from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:39:07.965+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:39:07.964+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:39:07.997+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:39:07.997+0000] {dag.py:4180} INFO - Setting next_dagrun for automated_financial_market_pipeline to 2026-12-04 22:00:00+00:00, run_after=2026-12-07 22:00:00+00:00
+[2026-12-07T12:39:08.027+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/market_data_dag.py took 1.514 seconds
+[2026-12-07T12:39:38.396+0000] {processor.py:186} INFO - Started process (PID=5243) to work on /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:39:38.399+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/market_data_dag.py for tasks to queue
+[2026-12-07T12:39:38.404+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:39:38.404+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:39:39.671+0000] {processor.py:925} INFO - DAG(s) 'automated_financial_market_pipeline' retrieved from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:39:39.712+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:39:39.711+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:39:39.742+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:39:39.742+0000] {dag.py:4180} INFO - Setting next_dagrun for automated_financial_market_pipeline to 2026-12-04 22:00:00+00:00, run_after=2026-12-07 22:00:00+00:00
+[2026-12-07T12:39:39.780+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/market_data_dag.py took 1.394 seconds
+[2026-12-07T12:40:10.430+0000] {processor.py:186} INFO - Started process (PID=5267) to work on /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:40:10.433+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/market_data_dag.py for tasks to queue
+[2026-12-07T12:40:10.439+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:40:10.438+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:40:11.702+0000] {processor.py:925} INFO - DAG(s) 'automated_financial_market_pipeline' retrieved from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:40:11.742+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:40:11.741+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:40:11.770+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:40:11.770+0000] {dag.py:4180} INFO - Setting next_dagrun for automated_financial_market_pipeline to 2026-12-04 22:00:00+00:00, run_after=2026-12-07 22:00:00+00:00
+[2026-12-07T12:40:11.800+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/market_data_dag.py took 1.386 seconds
+[2026-12-07T12:40:42.336+0000] {processor.py:186} INFO - Started process (PID=5291) to work on /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:40:42.340+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/market_data_dag.py for tasks to queue
+[2026-12-07T12:40:42.350+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:40:42.349+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:40:43.787+0000] {processor.py:925} INFO - DAG(s) 'automated_financial_market_pipeline' retrieved from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:40:43.830+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:40:43.830+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:40:43.868+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:40:43.868+0000] {dag.py:4180} INFO - Setting next_dagrun for automated_financial_market_pipeline to 2026-12-04 22:00:00+00:00, run_after=2026-12-07 22:00:00+00:00
+[2026-12-07T12:40:43.899+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/market_data_dag.py took 1.585 seconds
+[2026-12-07T12:41:14.025+0000] {processor.py:186} INFO - Started process (PID=5315) to work on /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:41:14.027+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/market_data_dag.py for tasks to queue
+[2026-12-07T12:41:14.031+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:41:14.031+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:41:15.244+0000] {processor.py:925} INFO - DAG(s) 'automated_financial_market_pipeline' retrieved from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:41:15.283+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:41:15.282+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:41:15.328+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:41:15.328+0000] {dag.py:4180} INFO - Setting next_dagrun for automated_financial_market_pipeline to 2026-12-04 22:00:00+00:00, run_after=2026-12-07 22:00:00+00:00
+[2026-12-07T12:41:15.353+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/market_data_dag.py took 1.338 seconds
+[2026-12-07T12:41:45.530+0000] {processor.py:186} INFO - Started process (PID=5339) to work on /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:41:45.533+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/market_data_dag.py for tasks to queue
+[2026-12-07T12:41:45.540+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:41:45.539+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:41:47.015+0000] {processor.py:925} INFO - DAG(s) 'automated_financial_market_pipeline' retrieved from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:41:47.057+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:41:47.056+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:41:47.090+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:41:47.090+0000] {dag.py:4180} INFO - Setting next_dagrun for automated_financial_market_pipeline to 2026-12-04 22:00:00+00:00, run_after=2026-12-07 22:00:00+00:00
+[2026-12-07T12:41:47.124+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/market_data_dag.py took 1.611 seconds
+[2026-12-07T12:42:17.402+0000] {processor.py:186} INFO - Started process (PID=5363) to work on /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:42:17.407+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/market_data_dag.py for tasks to queue
+[2026-12-07T12:42:17.416+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:42:17.415+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:42:19.183+0000] {processor.py:925} INFO - DAG(s) 'automated_financial_market_pipeline' retrieved from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:42:19.228+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:42:19.227+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:42:19.272+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:42:19.272+0000] {dag.py:4180} INFO - Setting next_dagrun for automated_financial_market_pipeline to 2026-12-04 22:00:00+00:00, run_after=2026-12-07 22:00:00+00:00
+[2026-12-07T12:42:19.327+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/market_data_dag.py took 1.954 seconds
+[2026-12-07T12:42:50.019+0000] {processor.py:186} INFO - Started process (PID=5387) to work on /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:42:50.021+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/market_data_dag.py for tasks to queue
+[2026-12-07T12:42:50.027+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:42:50.025+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:42:51.464+0000] {processor.py:925} INFO - DAG(s) 'automated_financial_market_pipeline' retrieved from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:42:51.500+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:42:51.499+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:42:51.532+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:42:51.532+0000] {dag.py:4180} INFO - Setting next_dagrun for automated_financial_market_pipeline to 2026-12-04 22:00:00+00:00, run_after=2026-12-07 22:00:00+00:00
+[2026-12-07T12:42:51.560+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/market_data_dag.py took 1.556 seconds
+[2026-12-07T12:43:21.887+0000] {processor.py:186} INFO - Started process (PID=5411) to work on /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:43:21.889+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/market_data_dag.py for tasks to queue
+[2026-12-07T12:43:21.895+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:43:21.894+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:43:23.285+0000] {processor.py:925} INFO - DAG(s) 'automated_financial_market_pipeline' retrieved from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:43:23.327+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:43:23.326+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:43:23.360+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:43:23.359+0000] {dag.py:4180} INFO - Setting next_dagrun for automated_financial_market_pipeline to 2026-12-04 22:00:00+00:00, run_after=2026-12-07 22:00:00+00:00
+[2026-12-07T12:43:23.390+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/market_data_dag.py took 1.517 seconds
+[2026-12-07T12:43:53.522+0000] {processor.py:186} INFO - Started process (PID=5435) to work on /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:43:53.524+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/market_data_dag.py for tasks to queue
+[2026-12-07T12:43:53.530+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:43:53.530+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:43:55.317+0000] {processor.py:925} INFO - DAG(s) 'automated_financial_market_pipeline' retrieved from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:43:55.393+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:43:55.392+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:43:55.461+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:43:55.461+0000] {dag.py:4180} INFO - Setting next_dagrun for automated_financial_market_pipeline to 2026-12-04 22:00:00+00:00, run_after=2026-12-07 22:00:00+00:00
+[2026-12-07T12:43:55.507+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/market_data_dag.py took 1.994 seconds
+[2026-12-07T12:44:25.713+0000] {processor.py:186} INFO - Started process (PID=5459) to work on /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:44:25.717+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/market_data_dag.py for tasks to queue
+[2026-12-07T12:44:25.723+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:44:25.722+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:44:27.026+0000] {processor.py:925} INFO - DAG(s) 'automated_financial_market_pipeline' retrieved from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:44:27.066+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:44:27.065+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:44:27.101+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:44:27.101+0000] {dag.py:4180} INFO - Setting next_dagrun for automated_financial_market_pipeline to 2026-12-04 22:00:00+00:00, run_after=2026-12-07 22:00:00+00:00
+[2026-12-07T12:44:27.132+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/market_data_dag.py took 1.434 seconds
+[2026-12-07T12:44:57.414+0000] {processor.py:186} INFO - Started process (PID=5483) to work on /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:44:57.416+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/market_data_dag.py for tasks to queue
+[2026-12-07T12:44:57.422+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:44:57.422+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:44:58.772+0000] {processor.py:925} INFO - DAG(s) 'automated_financial_market_pipeline' retrieved from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:44:58.824+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:44:58.823+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:44:58.862+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:44:58.862+0000] {dag.py:4180} INFO - Setting next_dagrun for automated_financial_market_pipeline to 2026-12-04 22:00:00+00:00, run_after=2026-12-07 22:00:00+00:00
+[2026-12-07T12:44:58.902+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/market_data_dag.py took 1.506 seconds
+[2026-12-07T12:45:29.527+0000] {processor.py:186} INFO - Started process (PID=5507) to work on /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:45:29.530+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/market_data_dag.py for tasks to queue
+[2026-12-07T12:45:29.536+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:45:29.535+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:45:30.877+0000] {processor.py:925} INFO - DAG(s) 'automated_financial_market_pipeline' retrieved from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:45:30.919+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:45:30.918+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:45:30.957+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:45:30.957+0000] {dag.py:4180} INFO - Setting next_dagrun for automated_financial_market_pipeline to 2026-12-04 22:00:00+00:00, run_after=2026-12-07 22:00:00+00:00
+[2026-12-07T12:45:30.991+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/market_data_dag.py took 1.484 seconds
+[2026-12-07T12:46:01.370+0000] {processor.py:186} INFO - Started process (PID=5531) to work on /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:46:01.373+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/market_data_dag.py for tasks to queue
+[2026-12-07T12:46:01.378+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:46:01.378+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:46:02.597+0000] {processor.py:925} INFO - DAG(s) 'automated_financial_market_pipeline' retrieved from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:46:02.633+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:46:02.633+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:46:02.669+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:46:02.669+0000] {dag.py:4180} INFO - Setting next_dagrun for automated_financial_market_pipeline to 2026-12-04 22:00:00+00:00, run_after=2026-12-07 22:00:00+00:00
+[2026-12-07T12:46:02.714+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/market_data_dag.py took 1.358 seconds
+[2026-12-07T12:46:33.360+0000] {processor.py:186} INFO - Started process (PID=5555) to work on /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:46:33.363+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/market_data_dag.py for tasks to queue
+[2026-12-07T12:46:33.371+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:46:33.370+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:46:34.723+0000] {processor.py:925} INFO - DAG(s) 'automated_financial_market_pipeline' retrieved from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:46:34.762+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:46:34.762+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:46:34.805+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:46:34.805+0000] {dag.py:4180} INFO - Setting next_dagrun for automated_financial_market_pipeline to 2026-12-04 22:00:00+00:00, run_after=2026-12-07 22:00:00+00:00
+[2026-12-07T12:46:34.835+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/market_data_dag.py took 1.490 seconds
+[2026-12-07T12:47:05.500+0000] {processor.py:186} INFO - Started process (PID=5579) to work on /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:47:05.503+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/market_data_dag.py for tasks to queue
+[2026-12-07T12:47:05.509+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:47:05.508+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:47:06.800+0000] {processor.py:925} INFO - DAG(s) 'automated_financial_market_pipeline' retrieved from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:47:06.847+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:47:06.847+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:47:06.883+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:47:06.882+0000] {dag.py:4180} INFO - Setting next_dagrun for automated_financial_market_pipeline to 2026-12-04 22:00:00+00:00, run_after=2026-12-07 22:00:00+00:00
+[2026-12-07T12:47:06.912+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/market_data_dag.py took 1.425 seconds
+[2026-12-07T12:47:37.041+0000] {processor.py:186} INFO - Started process (PID=5603) to work on /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:47:37.043+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/market_data_dag.py for tasks to queue
+[2026-12-07T12:47:37.048+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:47:37.047+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:47:38.354+0000] {processor.py:925} INFO - DAG(s) 'automated_financial_market_pipeline' retrieved from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:47:38.392+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:47:38.391+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:47:38.423+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:47:38.423+0000] {dag.py:4180} INFO - Setting next_dagrun for automated_financial_market_pipeline to 2026-12-04 22:00:00+00:00, run_after=2026-12-07 22:00:00+00:00
+[2026-12-07T12:47:38.465+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/market_data_dag.py took 1.433 seconds
+[2026-12-07T12:48:08.894+0000] {processor.py:186} INFO - Started process (PID=5627) to work on /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:48:08.897+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/market_data_dag.py for tasks to queue
+[2026-12-07T12:48:08.901+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:48:08.901+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:48:10.154+0000] {processor.py:925} INFO - DAG(s) 'automated_financial_market_pipeline' retrieved from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:48:10.194+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:48:10.194+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:48:10.225+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:48:10.225+0000] {dag.py:4180} INFO - Setting next_dagrun for automated_financial_market_pipeline to 2026-12-04 22:00:00+00:00, run_after=2026-12-07 22:00:00+00:00
+[2026-12-07T12:48:10.251+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/market_data_dag.py took 1.368 seconds
+[2026-12-07T12:48:40.770+0000] {processor.py:186} INFO - Started process (PID=5651) to work on /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:48:40.773+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/market_data_dag.py for tasks to queue
+[2026-12-07T12:48:40.780+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:48:40.779+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:48:42.044+0000] {processor.py:925} INFO - DAG(s) 'automated_financial_market_pipeline' retrieved from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:48:42.083+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:48:42.082+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:48:42.112+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:48:42.112+0000] {dag.py:4180} INFO - Setting next_dagrun for automated_financial_market_pipeline to 2026-12-04 22:00:00+00:00, run_after=2026-12-07 22:00:00+00:00
+[2026-12-07T12:48:42.139+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/market_data_dag.py took 1.387 seconds
+[2026-12-07T12:49:12.320+0000] {processor.py:186} INFO - Started process (PID=5675) to work on /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:49:12.323+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/market_data_dag.py for tasks to queue
+[2026-12-07T12:49:12.330+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:49:12.330+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:49:13.871+0000] {processor.py:925} INFO - DAG(s) 'automated_financial_market_pipeline' retrieved from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:49:13.909+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:49:13.909+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:49:13.942+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:49:13.942+0000] {dag.py:4180} INFO - Setting next_dagrun for automated_financial_market_pipeline to 2026-12-04 22:00:00+00:00, run_after=2026-12-07 22:00:00+00:00
+[2026-12-07T12:49:13.982+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/market_data_dag.py took 1.677 seconds
+[2026-12-07T12:49:44.415+0000] {processor.py:186} INFO - Started process (PID=5699) to work on /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:49:44.418+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/market_data_dag.py for tasks to queue
+[2026-12-07T12:49:44.423+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:49:44.423+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:49:45.731+0000] {processor.py:925} INFO - DAG(s) 'automated_financial_market_pipeline' retrieved from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:49:45.768+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:49:45.768+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:49:45.795+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:49:45.795+0000] {dag.py:4180} INFO - Setting next_dagrun for automated_financial_market_pipeline to 2026-12-04 22:00:00+00:00, run_after=2026-12-07 22:00:00+00:00
+[2026-12-07T12:49:45.826+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/market_data_dag.py took 1.428 seconds
+[2026-12-07T12:50:15.997+0000] {processor.py:186} INFO - Started process (PID=5723) to work on /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:50:15.999+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/market_data_dag.py for tasks to queue
+[2026-12-07T12:50:16.003+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:50:16.003+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:50:17.335+0000] {processor.py:925} INFO - DAG(s) 'automated_financial_market_pipeline' retrieved from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:50:17.399+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:50:17.398+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:50:17.466+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:50:17.465+0000] {dag.py:4180} INFO - Setting next_dagrun for automated_financial_market_pipeline to 2026-12-04 22:00:00+00:00, run_after=2026-12-07 22:00:00+00:00
+[2026-12-07T12:50:17.503+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/market_data_dag.py took 1.520 seconds
+[2026-12-07T12:50:47.794+0000] {processor.py:186} INFO - Started process (PID=5747) to work on /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:50:47.797+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/market_data_dag.py for tasks to queue
+[2026-12-07T12:50:47.807+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:50:47.806+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:50:49.163+0000] {processor.py:925} INFO - DAG(s) 'automated_financial_market_pipeline' retrieved from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:50:49.208+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:50:49.207+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:50:49.242+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:50:49.241+0000] {dag.py:4180} INFO - Setting next_dagrun for automated_financial_market_pipeline to 2026-12-04 22:00:00+00:00, run_after=2026-12-07 22:00:00+00:00
+[2026-12-07T12:50:49.277+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/market_data_dag.py took 1.504 seconds
+[2026-12-07T12:51:19.977+0000] {processor.py:186} INFO - Started process (PID=5771) to work on /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:51:19.980+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/market_data_dag.py for tasks to queue
+[2026-12-07T12:51:19.987+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:51:19.986+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:51:21.286+0000] {processor.py:925} INFO - DAG(s) 'automated_financial_market_pipeline' retrieved from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:51:21.323+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:51:21.322+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:51:21.356+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:51:21.356+0000] {dag.py:4180} INFO - Setting next_dagrun for automated_financial_market_pipeline to 2026-12-04 22:00:00+00:00, run_after=2026-12-07 22:00:00+00:00
+[2026-12-07T12:51:21.386+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/market_data_dag.py took 1.430 seconds
+[2026-12-07T12:51:52.027+0000] {processor.py:186} INFO - Started process (PID=5795) to work on /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:51:52.029+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/market_data_dag.py for tasks to queue
+[2026-12-07T12:51:52.036+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:51:52.034+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:51:53.418+0000] {processor.py:925} INFO - DAG(s) 'automated_financial_market_pipeline' retrieved from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:51:53.455+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:51:53.455+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:51:53.484+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:51:53.483+0000] {dag.py:4180} INFO - Setting next_dagrun for automated_financial_market_pipeline to 2026-12-04 22:00:00+00:00, run_after=2026-12-07 22:00:00+00:00
+[2026-12-07T12:51:53.518+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/market_data_dag.py took 1.507 seconds
+[2026-12-07T12:52:23.650+0000] {processor.py:186} INFO - Started process (PID=5819) to work on /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:52:23.653+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/market_data_dag.py for tasks to queue
+[2026-12-07T12:52:23.658+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:52:23.657+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:52:24.960+0000] {processor.py:925} INFO - DAG(s) 'automated_financial_market_pipeline' retrieved from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:52:25.004+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:52:25.004+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:52:25.036+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:52:25.036+0000] {dag.py:4180} INFO - Setting next_dagrun for automated_financial_market_pipeline to 2026-12-04 22:00:00+00:00, run_after=2026-12-07 22:00:00+00:00
+[2026-12-07T12:52:25.063+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/market_data_dag.py took 1.422 seconds
+[2026-12-07T12:52:55.724+0000] {processor.py:186} INFO - Started process (PID=5843) to work on /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:52:55.727+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/market_data_dag.py for tasks to queue
+[2026-12-07T12:52:55.732+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:52:55.731+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:52:57.042+0000] {processor.py:925} INFO - DAG(s) 'automated_financial_market_pipeline' retrieved from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:52:57.082+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:52:57.081+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:52:57.114+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:52:57.113+0000] {dag.py:4180} INFO - Setting next_dagrun for automated_financial_market_pipeline to 2026-12-04 22:00:00+00:00, run_after=2026-12-07 22:00:00+00:00
+[2026-12-07T12:52:57.149+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/market_data_dag.py took 1.440 seconds
+[2026-12-07T12:53:27.839+0000] {processor.py:186} INFO - Started process (PID=5867) to work on /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:53:27.842+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/market_data_dag.py for tasks to queue
+[2026-12-07T12:53:27.847+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:53:27.846+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:53:29.208+0000] {processor.py:925} INFO - DAG(s) 'automated_financial_market_pipeline' retrieved from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:53:29.250+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:53:29.249+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:53:29.279+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:53:29.279+0000] {dag.py:4180} INFO - Setting next_dagrun for automated_financial_market_pipeline to 2026-12-04 22:00:00+00:00, run_after=2026-12-07 22:00:00+00:00
+[2026-12-07T12:53:29.313+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/market_data_dag.py took 1.489 seconds
+[2026-12-07T12:53:59.521+0000] {processor.py:186} INFO - Started process (PID=5891) to work on /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:53:59.524+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/market_data_dag.py for tasks to queue
+[2026-12-07T12:53:59.530+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:53:59.529+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:54:00.876+0000] {processor.py:925} INFO - DAG(s) 'automated_financial_market_pipeline' retrieved from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:54:00.919+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:54:00.919+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:54:00.949+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:54:00.949+0000] {dag.py:4180} INFO - Setting next_dagrun for automated_financial_market_pipeline to 2026-12-04 22:00:00+00:00, run_after=2026-12-07 22:00:00+00:00
+[2026-12-07T12:54:00.977+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/market_data_dag.py took 1.471 seconds
+[2026-12-07T12:54:31.611+0000] {processor.py:186} INFO - Started process (PID=5915) to work on /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:54:31.613+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/market_data_dag.py for tasks to queue
+[2026-12-07T12:54:31.618+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:54:31.618+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:54:32.977+0000] {processor.py:925} INFO - DAG(s) 'automated_financial_market_pipeline' retrieved from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:54:33.022+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:54:33.022+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:54:33.057+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:54:33.057+0000] {dag.py:4180} INFO - Setting next_dagrun for automated_financial_market_pipeline to 2026-12-04 22:00:00+00:00, run_after=2026-12-07 22:00:00+00:00
+[2026-12-07T12:54:33.089+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/market_data_dag.py took 1.489 seconds
+[2026-12-07T12:55:03.743+0000] {processor.py:186} INFO - Started process (PID=5939) to work on /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:55:03.746+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/market_data_dag.py for tasks to queue
+[2026-12-07T12:55:03.755+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:55:03.754+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:55:05.551+0000] {processor.py:925} INFO - DAG(s) 'automated_financial_market_pipeline' retrieved from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:55:05.592+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:55:05.592+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:55:05.637+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:55:05.636+0000] {dag.py:4180} INFO - Setting next_dagrun for automated_financial_market_pipeline to 2026-12-04 22:00:00+00:00, run_after=2026-12-07 22:00:00+00:00
+[2026-12-07T12:55:05.668+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/market_data_dag.py took 1.937 seconds
+[2026-12-07T12:55:36.420+0000] {processor.py:186} INFO - Started process (PID=5963) to work on /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:55:36.423+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/market_data_dag.py for tasks to queue
+[2026-12-07T12:55:36.428+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:55:36.427+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:55:37.776+0000] {processor.py:925} INFO - DAG(s) 'automated_financial_market_pipeline' retrieved from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:55:37.818+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:55:37.818+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:55:37.854+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:55:37.854+0000] {dag.py:4180} INFO - Setting next_dagrun for automated_financial_market_pipeline to 2026-12-04 22:00:00+00:00, run_after=2026-12-07 22:00:00+00:00
+[2026-12-07T12:55:37.888+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/market_data_dag.py took 1.483 seconds
+[2026-12-07T12:56:08.459+0000] {processor.py:186} INFO - Started process (PID=5987) to work on /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:56:08.463+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/market_data_dag.py for tasks to queue
+[2026-12-07T12:56:08.470+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:56:08.469+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:56:09.846+0000] {processor.py:925} INFO - DAG(s) 'automated_financial_market_pipeline' retrieved from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:56:09.886+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:56:09.885+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:56:09.915+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:56:09.915+0000] {dag.py:4180} INFO - Setting next_dagrun for automated_financial_market_pipeline to 2026-12-04 22:00:00+00:00, run_after=2026-12-07 22:00:00+00:00
+[2026-12-07T12:56:09.943+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/market_data_dag.py took 1.502 seconds
+[2026-12-07T12:56:40.266+0000] {processor.py:186} INFO - Started process (PID=6011) to work on /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:56:40.269+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/market_data_dag.py for tasks to queue
+[2026-12-07T12:56:40.276+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:56:40.274+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:56:41.603+0000] {processor.py:925} INFO - DAG(s) 'automated_financial_market_pipeline' retrieved from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:56:41.641+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:56:41.641+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:56:41.671+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:56:41.671+0000] {dag.py:4180} INFO - Setting next_dagrun for automated_financial_market_pipeline to 2026-12-04 22:00:00+00:00, run_after=2026-12-07 22:00:00+00:00
+[2026-12-07T12:56:41.705+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/market_data_dag.py took 1.458 seconds
+[2026-12-07T12:57:12.417+0000] {processor.py:186} INFO - Started process (PID=6035) to work on /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:57:12.420+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/market_data_dag.py for tasks to queue
+[2026-12-07T12:57:12.425+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:57:12.425+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:57:13.847+0000] {processor.py:925} INFO - DAG(s) 'automated_financial_market_pipeline' retrieved from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:57:13.885+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:57:13.885+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:57:13.916+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:57:13.916+0000] {dag.py:4180} INFO - Setting next_dagrun for automated_financial_market_pipeline to 2026-12-04 22:00:00+00:00, run_after=2026-12-07 22:00:00+00:00
+[2026-12-07T12:57:13.944+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/market_data_dag.py took 1.544 seconds
+[2026-12-07T12:57:44.586+0000] {processor.py:186} INFO - Started process (PID=6059) to work on /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:57:44.589+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/market_data_dag.py for tasks to queue
+[2026-12-07T12:57:44.594+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:57:44.594+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:57:45.866+0000] {processor.py:925} INFO - DAG(s) 'automated_financial_market_pipeline' retrieved from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:57:45.908+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:57:45.907+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:57:45.937+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:57:45.937+0000] {dag.py:4180} INFO - Setting next_dagrun for automated_financial_market_pipeline to 2026-12-04 22:00:00+00:00, run_after=2026-12-07 22:00:00+00:00
+[2026-12-07T12:57:45.963+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/market_data_dag.py took 1.392 seconds
+[2026-12-07T12:58:16.592+0000] {processor.py:186} INFO - Started process (PID=6083) to work on /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:58:16.595+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/market_data_dag.py for tasks to queue
+[2026-12-07T12:58:16.600+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:58:16.599+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:58:17.911+0000] {processor.py:925} INFO - DAG(s) 'automated_financial_market_pipeline' retrieved from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:58:17.947+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:58:17.947+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:58:17.978+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:58:17.978+0000] {dag.py:4180} INFO - Setting next_dagrun for automated_financial_market_pipeline to 2026-12-04 22:00:00+00:00, run_after=2026-12-07 22:00:00+00:00
+[2026-12-07T12:58:18.006+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/market_data_dag.py took 1.428 seconds
+[2026-12-07T12:58:48.507+0000] {processor.py:186} INFO - Started process (PID=6110) to work on /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:58:48.512+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/market_data_dag.py for tasks to queue
+[2026-12-07T12:58:48.524+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:58:48.523+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:58:49.901+0000] {processor.py:925} INFO - DAG(s) 'automated_financial_market_pipeline' retrieved from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:58:49.946+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:58:49.945+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:58:49.982+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:58:49.982+0000] {dag.py:4180} INFO - Setting next_dagrun for automated_financial_market_pipeline to 2026-12-04 22:00:00+00:00, run_after=2026-12-07 22:00:00+00:00
+[2026-12-07T12:58:50.009+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/market_data_dag.py took 1.524 seconds
+[2026-12-07T12:59:20.287+0000] {processor.py:186} INFO - Started process (PID=6140) to work on /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:59:20.290+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/market_data_dag.py for tasks to queue
+[2026-12-07T12:59:20.298+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:59:20.297+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:59:22.240+0000] {processor.py:925} INFO - DAG(s) 'automated_financial_market_pipeline' retrieved from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:59:22.286+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:59:22.285+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:59:22.318+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:59:22.318+0000] {dag.py:4180} INFO - Setting next_dagrun for automated_financial_market_pipeline to 2026-12-04 22:00:00+00:00, run_after=2026-12-07 22:00:00+00:00
+[2026-12-07T12:59:22.345+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/market_data_dag.py took 2.072 seconds
+[2026-12-07T12:59:52.945+0000] {processor.py:186} INFO - Started process (PID=6170) to work on /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:59:52.948+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/market_data_dag.py for tasks to queue
+[2026-12-07T12:59:52.953+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:59:52.953+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:59:54.336+0000] {processor.py:925} INFO - DAG(s) 'automated_financial_market_pipeline' retrieved from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T12:59:54.378+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:59:54.378+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T12:59:54.408+0000] {logging_mixin.py:190} INFO - [2026-12-07T12:59:54.408+0000] {dag.py:4180} INFO - Setting next_dagrun for automated_financial_market_pipeline to 2026-12-04 22:00:00+00:00, run_after=2026-12-07 22:00:00+00:00
+[2026-12-07T12:59:54.446+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/market_data_dag.py took 1.513 seconds
+[2026-12-07T13:00:25.022+0000] {processor.py:186} INFO - Started process (PID=6197) to work on /opt/airflow/dags/market_data_dag.py
+[2026-12-07T13:00:25.025+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/market_data_dag.py for tasks to queue
+[2026-12-07T13:00:25.030+0000] {logging_mixin.py:190} INFO - [2026-12-07T13:00:25.029+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T13:00:26.465+0000] {processor.py:925} INFO - DAG(s) 'automated_financial_market_pipeline' retrieved from /opt/airflow/dags/market_data_dag.py
+[2026-12-07T13:00:26.509+0000] {logging_mixin.py:190} INFO - [2026-12-07T13:00:26.508+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-07T13:00:26.552+0000] {logging_mixin.py:190} INFO - [2026-12-07T13:00:26.551+0000] {dag.py:4180} INFO - Setting next_dagrun for automated_financial_market_pipeline to 2026-12-04 22:00:00+00:00, run_after=2026-12-07 22:00:00+00:00
+[2026-12-07T13:00:26.579+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/market_data_dag.py took 1.570 seconds

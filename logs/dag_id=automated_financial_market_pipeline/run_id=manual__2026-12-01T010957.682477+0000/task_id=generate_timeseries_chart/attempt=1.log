@@ -1,0 +1,18 @@
+[2026-12-01T01:10:37.161+0000] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2026-12-01T01:10:37.204+0000] {taskinstance.py:2614} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: automated_financial_market_pipeline.generate_timeseries_chart manual__2026-12-01T01:09:57.682477+00:00 [queued]>
+[2026-12-01T01:10:37.225+0000] {taskinstance.py:2614} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: automated_financial_market_pipeline.generate_timeseries_chart manual__2026-12-01T01:09:57.682477+00:00 [queued]>
+[2026-12-01T01:10:37.236+0000] {taskinstance.py:2867} INFO - Starting attempt 1 of 3
+[2026-12-01T01:10:37.259+0000] {taskinstance.py:2890} INFO - Executing <Task(PythonOperator): generate_timeseries_chart> on 2026-12-01 01:09:57.682477+00:00
+[2026-12-01T01:10:37.270+0000] {standard_task_runner.py:72} INFO - Started process 1194 to run task
+[2026-12-01T01:10:37.286+0000] {standard_task_runner.py:104} INFO - Running: ['***', 'tasks', 'run', 'automated_financial_market_pipeline', 'generate_timeseries_chart', 'manual__2026-12-01T01:09:57.682477+00:00', '--job-id', '12', '--raw', '--subdir', 'DAGS_FOLDER/market_data_dag.py', '--cfg-path', '/tmp/tmphlemva4p']
+[2026-12-01T01:10:37.296+0000] {standard_task_runner.py:105} INFO - Job 12: Subtask generate_timeseries_chart
+[2026-12-01T01:10:37.423+0000] {task_command.py:467} INFO - Running <TaskInstance: automated_financial_market_pipeline.generate_timeseries_chart manual__2026-12-01T01:09:57.682477+00:00 [running]> on host 1a9d6436b602
+[2026-12-01T01:10:37.626+0000] {taskinstance.py:3134} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='data_engineering' AIRFLOW_CTX_DAG_ID='automated_financial_market_pipeline' AIRFLOW_CTX_TASK_ID='generate_timeseries_chart' AIRFLOW_CTX_EXECUTION_DATE='2026-12-01T01:09:57.682477+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-12-01T01:09:57.682477+00:00'
+[2026-12-01T01:10:37.630+0000] {taskinstance.py:732} INFO - ::endgroup::
+[2026-12-01T01:10:38.749+0000] {visualize.py:51} INFO - Saved visualization to /opt/***/docs/market_timeseries.png
+[2026-12-01T01:10:38.752+0000] {python.py:240} INFO - Done. Returned value was: None
+[2026-12-01T01:10:38.772+0000] {taskinstance.py:341} INFO - ::group::Post task execution logs
+[2026-12-01T01:10:38.774+0000] {taskinstance.py:353} INFO - Marking task as SUCCESS. dag_id=automated_financial_market_pipeline, task_id=generate_timeseries_chart, run_id=manual__2026-12-01T01:09:57.682477+00:00, execution_date=20261201T010957, start_date=20261201T011037, end_date=20261201T011038
+[2026-12-01T01:10:38.863+0000] {local_task_job_runner.py:266} INFO - Task exited with return code 0
+[2026-12-01T01:10:38.897+0000] {taskinstance.py:3901} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2026-12-01T01:10:38.902+0000] {local_task_job_runner.py:245} INFO - ::endgroup::

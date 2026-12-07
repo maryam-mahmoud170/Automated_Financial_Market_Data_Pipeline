@@ -1,0 +1,46 @@
+Table dim_assets {
+  asset_id int [pk, increment]
+  symbol varchar(16) [unique, not null]
+  asset_type varchar(30)
+  currency varchar(10)
+  created_at timestamptz
+}
+
+Table raw_market_quotes {
+  raw_id bigint [pk, increment]
+  symbol varchar(16) [not null]
+  raw_trade_date varchar(50) [not null]
+  raw_payload jsonb [not null]
+  ingested_at timestamptz
+}
+
+Table fact_daily_market_data {
+  record_id bigint [pk, increment]
+  asset_id int [ref: > dim_assets.asset_id, not null]
+  trade_date date [not null]
+  open_price numeric(14,4) [not null]
+  high_price numeric(14,4) [not null]
+  low_price numeric(14,4) [not null]
+  close_price numeric(14,4) [not null]
+  volume bigint [not null]
+  daily_return numeric(12,6)
+  cumulative_return numeric(12,6)
+  ma_7d numeric(14,4)
+  ma_30d numeric(14,4)
+  volatility_7d numeric(12,6)
+  volume_ma_7d numeric(18,2)
+  volume_ratio_7d numeric(10,4)
+  updated_at timestamptz
+}
+
+Table etl_pipeline_runs {
+  run_id int [pk, increment]
+  pipeline_step varchar(50) [not null]
+  symbol varchar(16)
+  last_extracted_date date
+  rows_processed int
+  status varchar(20) [not null]
+  error_message text
+  started_at timestamptz
+  finished_at timestamptz
+}
