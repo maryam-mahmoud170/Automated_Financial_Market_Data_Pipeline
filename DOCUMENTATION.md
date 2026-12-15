@@ -3,7 +3,7 @@
 **Automated Financial Market Data Pipeline**
 Digital Egypt Pioneers Initiative (DEPI) | Track: Microsoft Data Engineering | Team 4
 
-![Project infographic](DEPI_Project_Roadmap.png)
+![Project infographic](docs/DEPI%20Project%20Infograph.png)
 
 **Contents:** [1. Project Planning](#1-project-planning) | [2. Stakeholder Analysis](#2-stakeholder-analysis) | [3. Database Design](#3-database-design) | [4. UI/UX Design](#4-uiux-design)
 
